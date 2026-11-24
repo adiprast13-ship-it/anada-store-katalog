@@ -90,39 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "laptop_ai",
-      "category": "AI & Laptop",
-      "icon": "💻",
-      "accent": "#38bdf8",
-      "price": "Shopee Mall",
-      "sold": "3RB+ Terjual",
-      "badge": "Shopee Mall • Komisi 15%",
-      "commission": "15%",
-      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
-      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
-      "url": "https://s.shopee.co.id/Lp18HPn98",
-      "keywords": [
-        "ai",
-        "laptop",
-        "coding",
-        "koding",
-        "python",
-        "otomasi",
-        "script",
-        "programmer",
-        "developer",
-        "software",
-        "open",
-        "source",
-        "prompt",
-        "prompting"
-      ],
-      "is_campaign": false,
-      "trend_score": 62.5,
-      "demand_matches": 10,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "campaign_wardah_mall",
       "category": "Campaign & Promo",
       "icon": "✨",
@@ -177,6 +144,39 @@
       "campaign_end": "2026-11-27",
       "trend_score": 57.5,
       "demand_matches": 0,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "laptop_ai",
+      "category": "AI & Laptop",
+      "icon": "💻",
+      "accent": "#38bdf8",
+      "price": "Shopee Mall",
+      "sold": "3RB+ Terjual",
+      "badge": "Shopee Mall • Komisi 15%",
+      "commission": "15%",
+      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
+      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "keywords": [
+        "ai",
+        "laptop",
+        "coding",
+        "koding",
+        "python",
+        "otomasi",
+        "script",
+        "programmer",
+        "developer",
+        "software",
+        "open",
+        "source",
+        "prompt",
+        "prompting"
+      ],
+      "is_campaign": false,
+      "trend_score": 42.5,
+      "demand_matches": 10,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -304,9 +304,14 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-24 23:08 WIB",
-    "last_refreshed_iso": "2026-11-24T23:08:42+07:00",
+    "last_refreshed_wib": "2026-11-25 05:08 WIB",
+    "last_refreshed_iso": "2026-11-25T05:08:50+07:00",
     "seasonal_campaigns": [
+      {
+        "name": "Shopee Payday / Gajian Sale",
+        "tag": "gajian_sale",
+        "end_date": "2026-11-28"
+      },
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
         "tag": "hujan_voucher_desember",
@@ -314,20 +319,33 @@
       }
     ],
     "trend_signals": [
-      "dortmund vs betis",
-      "david warner",
-      "cska",
-      "liga champions",
-      "brasil u-17 vs tanzania u-17",
-      "como vs aek",
-      "al-ahli dubai vs al-qadisiyah",
-      "slovan bratislava"
+      "klasemen real madrid",
+      "vinícius júnior",
+      "real betis vs",
+      "napoli",
+      "polisi",
+      "arda güler",
+      "john herdman",
+      "maximilian beier"
     ],
-    "expiring_soon": [],
+    "expiring_soon": [
+      {
+        "id": "campaign_wardah_mall",
+        "name": "Wardah Official Shop — Brand Day Paragon",
+        "campaign_end": "2026-11-27",
+        "days_left": 2
+      },
+      {
+        "id": "campaign_wardah_spray",
+        "name": "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml",
+        "campaign_end": "2026-11-27",
+        "days_left": 2
+      }
+    ],
     "detected_gaps": [
       "Kebutuhan Video AI/Coding: Keyboard/Mouse Wireless atau USB Hub Desk",
       "Kebutuhan Video Kreator/Faceless: Tripod HP & Lampu LED Studio",
-      "Campaign Musiman Aktif: Misi Affiliate: Hujan Voucher Desember & 12.12 Sale (belum ada link promo di katalog)"
+      "Campaign Musiman Aktif: Shopee Payday / Gajian Sale (belum ada link promo di katalog)"
     ],
     "total_active": 9,
     "total_archived": 0,
