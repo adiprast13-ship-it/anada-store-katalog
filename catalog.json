@@ -4,6 +4,21 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
+      "title": "Kenapa Otak Cepat Kehilangan Fokus? Ini Penjelasannya #Shorts",
+      "video_id": "-9Op3BqPiQs",
+      "url": "https://youtube.com/shorts/-9Op3BqPiQs"
+    },
+    {
+      "title": "Strategi 20 Menit Kerja Fokus Biar Otak Nggak Overload #Shorts",
+      "video_id": "ad4yCmTqzHI",
+      "url": "https://youtube.com/shorts/ad4yCmTqzHI"
+    },
+    {
+      "title": "Bedah Otak 100+ Pasien: Fakta Mengejutkan Dokter Saraf #Shorts",
+      "video_id": "Jww55VWLCkQ",
+      "url": "https://youtube.com/shorts/Jww55VWLCkQ"
+    },
+    {
       "title": "Celetukan Polos Vior Bikin Studio Pecah! — Part 2 #Shorts",
       "video_id": "PBjYiHbAu6s",
       "url": "https://youtube.com/shorts/PBjYiHbAu6s"
@@ -17,21 +32,6 @@
       "title": "Fakta Menarik di Balik Cerita Nadia Omara #Shorts",
       "video_id": "ZGo7UFboBLU",
       "url": "https://youtube.com/shorts/ZGo7UFboBLU"
-    },
-    {
-      "title": "Insight Mengejutkan dari Nadia Omara soal KHW #Shorts",
-      "video_id": "kU2Y0h1vGso",
-      "url": "https://youtube.com/shorts/kU2Y0h1vGso"
-    },
-    {
-      "title": "Nadia Omara Bicara Kisah Horor & KHW — Bagian 1 #Shorts",
-      "video_id": "AQEcYCC74AA",
-      "url": "https://youtube.com/shorts/AQEcYCC74AA"
-    },
-    {
-      "title": "Bocorkan GTA 6 Cuma Modal TV Hotel?! #Shorts",
-      "video_id": "xdTenSjaxZY",
-      "url": "https://youtube.com/shorts/xdTenSjaxZY"
     }
   ],
   "products": [
@@ -180,34 +180,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "podcast_konten",
-      "category": "Podcast & Konten",
-      "icon": "🎙️",
-      "accent": "#a78bfa",
-      "price": "Rp 79.900",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Kreator • 13%",
-      "commission": "13%",
-      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
-      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
-      "url": "https://s.shopee.co.id/AAIwqYWjPY",
-      "keywords": [
-        "podcast",
-        "mic",
-        "mikrofon",
-        "rekam",
-        "kreator",
-        "konten",
-        "faceless",
-        "editing",
-        "video"
-      ],
-      "is_campaign": false,
-      "trend_score": 46.5,
-      "demand_matches": 5,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "otak_fokus",
       "category": "Otak & Fokus",
       "icon": "🧠",
@@ -240,6 +212,34 @@
       "is_campaign": false,
       "trend_score": 38.5,
       "demand_matches": 16,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "podcast_konten",
+      "category": "Podcast & Konten",
+      "icon": "🎙️",
+      "accent": "#a78bfa",
+      "price": "Rp 79.900",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Kreator • 13%",
+      "commission": "13%",
+      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
+      "url": "https://s.shopee.co.id/AAIwqYWjPY",
+      "keywords": [
+        "podcast",
+        "mic",
+        "mikrofon",
+        "rekam",
+        "kreator",
+        "konten",
+        "faceless",
+        "editing",
+        "video"
+      ],
+      "is_campaign": false,
+      "trend_score": 26.5,
+      "demand_matches": 5,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -304,8 +304,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-23 17:06 WIB",
-    "last_refreshed_iso": "2026-11-23T17:06:12+07:00",
+    "last_refreshed_wib": "2026-11-24 23:08 WIB",
+    "last_refreshed_iso": "2026-11-24T23:08:42+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -314,14 +314,14 @@
       }
     ],
     "trend_signals": [
-      "wapres",
-      "ary bastari",
-      "amran sulaiman",
-      "michael owen",
-      "buron",
-      "bahlil lahadalia",
-      "atr bpn",
-      "monza vs fiorentina"
+      "dortmund vs betis",
+      "david warner",
+      "cska",
+      "liga champions",
+      "brasil u-17 vs tanzania u-17",
+      "como vs aek",
+      "al-ahli dubai vs al-qadisiyah",
+      "slovan bratislava"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -337,6 +337,6 @@
       "Wardah Official Shop — Brand Day Paragon",
       "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml"
     ],
-    "last_catalog_alert_date": ""
+    "last_catalog_alert_date": "2026-11-23"
   }
 }
