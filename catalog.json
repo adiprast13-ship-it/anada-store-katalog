@@ -215,6 +215,38 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
+      "id": "bisnis_umkm",
+      "category": "Bisnis & UMKM",
+      "icon": "📈",
+      "accent": "#fbbf24",
+      "price": "Rp 72.250",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Finansial • 10%",
+      "commission": "10%",
+      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
+      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
+      "url": "https://s.shopee.co.id/8fU93pxHyo",
+      "keywords": [
+        "bisnis",
+        "umkm",
+        "uang",
+        "keuangan",
+        "finansial",
+        "investasi",
+        "marketing",
+        "jualan",
+        "cuan",
+        "usaha",
+        "ekonomi",
+        "gaji",
+        "mahal"
+      ],
+      "is_campaign": false,
+      "trend_score": 29.0,
+      "demand_matches": 1,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
       "id": "podcast_konten",
       "category": "Podcast & Konten",
       "icon": "🎙️",
@@ -269,43 +301,11 @@
       "trend_score": 9.07,
       "demand_matches": 0,
       "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "bisnis_umkm",
-      "category": "Bisnis & UMKM",
-      "icon": "📈",
-      "accent": "#fbbf24",
-      "price": "Rp 72.250",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Finansial • 10%",
-      "commission": "10%",
-      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
-      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
-      "url": "https://s.shopee.co.id/8fU93pxHyo",
-      "keywords": [
-        "bisnis",
-        "umkm",
-        "uang",
-        "keuangan",
-        "finansial",
-        "investasi",
-        "marketing",
-        "jualan",
-        "cuan",
-        "usaha",
-        "ekonomi",
-        "gaji",
-        "mahal"
-      ],
-      "is_campaign": false,
-      "trend_score": 9.0,
-      "demand_matches": 1,
-      "updated_at": "2026-11-23T14:40:46+07:00"
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-25 05:08 WIB",
-    "last_refreshed_iso": "2026-11-25T05:08:50+07:00",
+    "last_refreshed_wib": "2026-11-25 11:08 WIB",
+    "last_refreshed_iso": "2026-11-25T11:08:51+07:00",
     "seasonal_campaigns": [
       {
         "name": "Shopee Payday / Gajian Sale",
@@ -319,14 +319,14 @@
       }
     ],
     "trend_signals": [
-      "klasemen real madrid",
-      "vinícius júnior",
-      "real betis vs",
-      "napoli",
-      "polisi",
-      "arda güler",
-      "john herdman",
-      "maximilian beier"
+      "pemerintah",
+      "seleksi cpns",
+      "rudy susmanto",
+      "laporan keuangan danantara",
+      "america de cali",
+      "san jose earthquakes",
+      "umk jakarta 2027",
+      "nuggets vs mavericks"
     ],
     "expiring_soon": [
       {
