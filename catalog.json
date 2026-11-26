@@ -119,7 +119,7 @@
       ],
       "is_campaign": false,
       "trend_score": 62.5,
-      "demand_matches": 9,
+      "demand_matches": 17,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -243,34 +243,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "kopi_olahraga",
-      "category": "Kopi & Olahraga",
-      "icon": "☕",
-      "accent": "#fb7185",
-      "price": "Rp 96.630",
-      "sold": "10RB+ Terjual",
-      "badge": "Komisi XTRA 18.15%",
-      "commission": "18.15% (Komisi XTRA)",
-      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
-      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
-      "url": "https://s.shopee.co.id/70Lv4oFXm2",
-      "keywords": [
-        "kopi",
-        "ngopi",
-        "lari",
-        "olahraga",
-        "minum",
-        "kafein",
-        "gym",
-        "fitness",
-        "trail"
-      ],
-      "is_campaign": false,
-      "trend_score": 9.07,
-      "demand_matches": 0,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "bisnis_umkm",
       "category": "Bisnis & UMKM",
       "icon": "📈",
@@ -298,14 +270,42 @@
         "mahal"
       ],
       "is_campaign": false,
-      "trend_score": 9.0,
-      "demand_matches": 1,
+      "trend_score": 21.0,
+      "demand_matches": 4,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "kopi_olahraga",
+      "category": "Kopi & Olahraga",
+      "icon": "☕",
+      "accent": "#fb7185",
+      "price": "Rp 96.630",
+      "sold": "10RB+ Terjual",
+      "badge": "Komisi XTRA 18.15%",
+      "commission": "18.15% (Komisi XTRA)",
+      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
+      "url": "https://s.shopee.co.id/70Lv4oFXm2",
+      "keywords": [
+        "kopi",
+        "ngopi",
+        "lari",
+        "olahraga",
+        "minum",
+        "kafein",
+        "gym",
+        "fitness",
+        "trail"
+      ],
+      "is_campaign": false,
+      "trend_score": 9.07,
+      "demand_matches": 0,
       "updated_at": "2026-11-23T14:40:46+07:00"
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-26 17:09 WIB",
-    "last_refreshed_iso": "2026-11-26T17:09:37+07:00",
+    "last_refreshed_wib": "2026-11-26 23:09 WIB",
+    "last_refreshed_iso": "2026-11-26T23:09:53+07:00",
     "seasonal_campaigns": [
       {
         "name": "Shopee Payday / Gajian Sale",
@@ -319,14 +319,14 @@
       }
     ],
     "trend_signals": [
-      "tampines vs shanghai shenhua",
-      "moto3 musim 2026",
-      "gangwon vs kitchee",
-      "1password hacked",
-      "fahd el fouz",
-      "one piece 1200",
-      "sekjen mpr",
-      "cek bsu kemnaker"
+      "dinamo zagreb",
+      "the spy who dumped me",
+      "kairat vs mjällby",
+      "ajax vs thun",
+      "liga europa",
+      "maroko u-17 vs tim nasional u-17 spanyol",
+      "piala dunia u-17",
+      "crystal palace vs real sociedad"
     ],
     "expiring_soon": [
       {
