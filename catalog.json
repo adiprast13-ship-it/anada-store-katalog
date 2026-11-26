@@ -90,39 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "laptop_ai",
-      "category": "AI & Laptop",
-      "icon": "💻",
-      "accent": "#38bdf8",
-      "price": "Shopee Mall",
-      "sold": "3RB+ Terjual",
-      "badge": "Shopee Mall • Komisi 15%",
-      "commission": "15%",
-      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
-      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
-      "url": "https://s.shopee.co.id/Lp18HPn98",
-      "keywords": [
-        "ai",
-        "laptop",
-        "coding",
-        "koding",
-        "python",
-        "otomasi",
-        "script",
-        "programmer",
-        "developer",
-        "software",
-        "open",
-        "source",
-        "prompt",
-        "prompting"
-      ],
-      "is_campaign": false,
-      "trend_score": 62.5,
-      "demand_matches": 17,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "campaign_wardah_mall",
       "category": "Campaign & Promo",
       "icon": "✨",
@@ -177,6 +144,39 @@
       "campaign_end": "2026-11-27",
       "trend_score": 57.5,
       "demand_matches": 0,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "laptop_ai",
+      "category": "AI & Laptop",
+      "icon": "💻",
+      "accent": "#38bdf8",
+      "price": "Shopee Mall",
+      "sold": "3RB+ Terjual",
+      "badge": "Shopee Mall • Komisi 15%",
+      "commission": "15%",
+      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
+      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "keywords": [
+        "ai",
+        "laptop",
+        "coding",
+        "koding",
+        "python",
+        "otomasi",
+        "script",
+        "programmer",
+        "developer",
+        "software",
+        "open",
+        "source",
+        "prompt",
+        "prompting"
+      ],
+      "is_campaign": false,
+      "trend_score": 42.5,
+      "demand_matches": 17,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -304,8 +304,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-26 23:09 WIB",
-    "last_refreshed_iso": "2026-11-26T23:09:53+07:00",
+    "last_refreshed_wib": "2026-11-27 05:09 WIB",
+    "last_refreshed_iso": "2026-11-27T05:09:54+07:00",
     "seasonal_campaigns": [
       {
         "name": "Shopee Payday / Gajian Sale",
@@ -319,27 +319,27 @@
       }
     ],
     "trend_signals": [
-      "dinamo zagreb",
-      "the spy who dumped me",
-      "kairat vs mjällby",
-      "ajax vs thun",
-      "liga europa",
-      "maroko u-17 vs tim nasional u-17 spanyol",
-      "piala dunia u-17",
-      "crystal palace vs real sociedad"
+      "real madrid c.f.",
+      "hoffenheim vs sturm",
+      "lyon vs lillestrom",
+      "twente",
+      "emas",
+      "mahkamah agung",
+      "balša sekulić",
+      "iran"
     ],
     "expiring_soon": [
       {
         "id": "campaign_wardah_mall",
         "name": "Wardah Official Shop — Brand Day Paragon",
         "campaign_end": "2026-11-27",
-        "days_left": 1
+        "days_left": 0
       },
       {
         "id": "campaign_wardah_spray",
         "name": "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml",
         "campaign_end": "2026-11-27",
-        "days_left": 1
+        "days_left": 0
       }
     ],
     "detected_gaps": [
