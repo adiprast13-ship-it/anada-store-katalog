@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "timestamp": "2026-11-30 01:02:50 WIB",
-  "iso_timestamp": "2026-11-29T18:02:50Z",
+  "timestamp": "2026-11-30 01:08:41 WIB",
+  "iso_timestamp": "2026-11-29T18:08:41Z",
   "youtube_monetization": {
     "ok": true,
     "channel_id": "UCXBg06RdQPe2PqTyTF694Aw",
@@ -145,6 +145,7 @@
     "daily_touchpoints": 9,
     "monthly_touchpoints": 270,
     "total_platforms": 3,
+    "shopping_catalog_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
     "platforms": {
       "instagram": {
         "platform": "instagram",
@@ -158,7 +159,8 @@
         "session_type": "chrome_web_session",
         "status": "Terhubung via Chrome Web Session",
         "auto_clone": "Aktif (Reels 9:16)",
-        "bio": "🧠 Hal-hal menarik yang bikin pintar tiap hari.\n🔬 Sains Tubuh • Fenomena Alam • AI Praktis\n✨ Seri edukasi baru tiap hari\n👇 Follow @ukishoten!",
+        "bio": "🧠 Hal-hal menarik bikin pintar tiap hari.\n🔬 Sains • Alam • AI Praktis\n✨ Seri edukasi baru tiap hari\n🛒 Belanja & rekomendasi cek link bio 👇",
+        "external_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
         "profile_url": "https://www.instagram.com/ukishoten/"
       },
       "tiktok": {
@@ -173,7 +175,8 @@
         "session_type": "chrome_web_session",
         "status": "Terhubung via Chrome Web Session",
         "auto_clone": "Aktif (TikTok Video 9:16)",
-        "bio": "Hal-hal menarik yang bikin kita lebih pintar setiap hari. Sains Tubuh, Fenomena Alam & AI Praktis. Follow @ukishoten!",
+        "bio": "🧠 Hal-hal menarik bikin pintar tiap hari! 🔬 Sains, Alam & AI Praktis. 🛒 Cek rekomendasi belanja 👇",
+        "website_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
         "profile_url": "https://www.tiktok.com/@ukishoten"
       },
       "youtube": {
@@ -185,6 +188,7 @@
         "target_milestone": 500,
         "status": "Terhubung (YouTube Data API v3)",
         "auto_clone": "Master Source",
+        "shopping_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
         "channel_url": "https://www.youtube.com/@AnadaStore"
       }
     },
@@ -242,25 +246,25 @@
     "hostname": "Apex-UKI-Core",
     "battery": {
       "available": true,
-      "percent": 70,
+      "percent": 75,
       "status": "Charging",
       "is_charging": true,
-      "badge": "70% (Charging)"
+      "badge": "75% (Charging)"
     },
     "connection": {
       "status": "Online (Terhubung)",
       "online": true,
-      "latency_ms": 20.6,
+      "latency_ms": 23.1,
       "mode": "Remote Public Telemetry (Akses Global)"
     },
     "ram": {
       "total_gb": 7.49,
-      "used_gb": 5.14,
-      "free_gb": 2.35,
-      "percent": 68.7,
+      "used_gb": 5.52,
+      "free_gb": 1.97,
+      "percent": 73.7,
       "swap_total_gb": 2.0,
-      "swap_used_gb": 1.27,
-      "swap_percent": 63.3
+      "swap_used_gb": 1.26,
+      "swap_percent": 62.8
     },
     "rom": {
       "total_gb": 233.2,
@@ -285,12 +289,12 @@
         {
           "zone": "thermal_zone5",
           "type": "iwlwifi_1",
-          "temp_c": 57.0
+          "temp_c": 61.0
         },
         {
           "zone": "thermal_zone3",
           "type": "SEN3",
-          "temp_c": 47.0
+          "temp_c": 46.0
         },
         {
           "zone": "thermal_zone1",
@@ -306,10 +310,10 @@
     },
     "cpu": {
       "cores": 4,
-      "load_1m": 6.07,
-      "load_5m": 8.8,
-      "load_15m": 9.06,
-      "uptime_hours": 2.7
+      "load_1m": 8.73,
+      "load_5m": 8.53,
+      "load_15m": 8.82,
+      "uptime_hours": 2.8
     },
     "services": {
       "uki-backend": "active",
@@ -591,7 +595,7 @@
   "catalog": {
     "total_active": 7,
     "total_archived": 2,
-    "last_refreshed_wib": "2026-11-30 00:54 WIB",
+    "last_refreshed_wib": "2026-11-30 01:03 WIB",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -605,14 +609,14 @@
     ],
     "expiring_soon": [],
     "trend_signals": [
+      "gil vicente",
+      "taiwan elections",
       "f1",
       "sevilla",
       "psis semarang",
       "city vs",
       "twente",
-      "white",
-      "anthony gordon",
-      "abdukodir khusanov"
+      "white"
     ],
     "detected_gaps": [
       "Kebutuhan Video AI/Coding: Keyboard/Mouse Wireless atau USB Hub Desk",
@@ -647,7 +651,7 @@
         "url": "https://s.shopee.co.id/Lp18HPn98",
         "is_campaign": false,
         "campaign_end": null,
-        "trend_score": 42.5,
+        "trend_score": 62.5,
         "demand_matches": 16
       },
       {
