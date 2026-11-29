@@ -118,7 +118,7 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
+      "trend_score": 62.5,
       "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-29 22:28 WIB",
-    "last_refreshed_iso": "2026-11-29T22:28:49+07:00",
+    "last_refreshed_wib": "2026-11-29 23:27 WIB",
+    "last_refreshed_iso": "2026-11-29T23:27:31+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "100 days of deception episode 16",
-      "real sociedad vs sevilla",
-      "pakistan",
-      "marc casadó",
-      "leipzig",
-      "jay idzes",
-      "tottenham hotspur f.c.",
-      "pierre-emerick aubameyang"
+      "al ain vs al-ahli dubai",
+      "celtic",
+      "az alkmaar",
+      "lyon vs monaco",
+      "david raya",
+      "f1 qatar",
+      "prediksi harga emas",
+      "dani olmo"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -278,6 +278,6 @@
       "PHOENIX PHONE — Aksesoris HP & Fast Charging",
       "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
-    "last_catalog_alert_date": "2026-11-26"
+    "last_catalog_alert_date": "2026-11-29"
   }
 }
