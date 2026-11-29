@@ -1,46 +1,46 @@
 {
   "ok": true,
-  "timestamp": "2026-11-23 14:40:49 WIB",
-  "iso_timestamp": "2026-11-23T07:40:49Z",
+  "timestamp": "2026-11-30 00:54:03 WIB",
+  "iso_timestamp": "2026-11-29T17:54:03Z",
   "youtube_monetization": {
     "ok": true,
     "channel_id": "UCXBg06RdQPe2PqTyTF694Aw",
     "channel_title": "Anada Store",
     "channel_handle": "@anadastore",
     "channel_url": "https://www.youtube.com/@AnadaStore",
-    "fetched_epoch": 1795419649.3343225,
-    "synced_wib": "2026-11-23 14:40 WIB",
-    "subscribers": 1,
-    "total_views": 4434,
-    "total_videos": 30,
-    "uploads_90d": 30,
-    "views_90d": 4434,
-    "total_likes": 52,
+    "fetched_epoch": 1795974842.7582734,
+    "synced_wib": "2026-11-30 00:54 WIB",
+    "subscribers": 2,
+    "total_views": 8158,
+    "total_videos": 42,
+    "uploads_90d": 42,
+    "views_90d": 8158,
+    "total_likes": 77,
     "total_comments": 0,
-    "avg_views_per_video": 147.8,
+    "avg_views_per_video": 194.2,
     "watch_hours_365d": null,
     "watch_hours_note": "Cek di YouTube Studio > Earn (butuh scope Analytics API)",
     "tier1": {
       "name": "Tier 1 YPP Awal (Shopping Affiliate, Super Thanks & Membership)",
       "subscribers": {
-        "current": 1,
+        "current": 2,
         "target": 500,
-        "pct": 0.2,
-        "remaining": 499,
+        "pct": 0.4,
+        "remaining": 498,
         "met": false
       },
       "uploads_90d": {
-        "current": 30,
+        "current": 42,
         "target": 3,
         "pct": 100.0,
         "remaining": 0,
         "met": true
       },
       "shorts_views_90d": {
-        "current": 4434,
+        "current": 8158,
         "target": 3000000,
-        "pct": 0.15,
-        "remaining": 2995566,
+        "pct": 0.27,
+        "remaining": 2991842,
         "met": false
       },
       "watch_hours_365d": {
@@ -54,17 +54,17 @@
     "tier2": {
       "name": "Tier 2 YPP Penuh (Iklan AdSense & Bagi Hasil Shorts Feed)",
       "subscribers": {
-        "current": 1,
+        "current": 2,
         "target": 1000,
-        "pct": 0.1,
-        "remaining": 999,
+        "pct": 0.2,
+        "remaining": 998,
         "met": false
       },
       "shorts_views_90d": {
-        "current": 4434,
+        "current": 8158,
         "target": 10000000,
-        "pct": 0.04,
-        "remaining": 9995566,
+        "pct": 0.08,
+        "remaining": 9991842,
         "met": false
       },
       "watch_hours_365d": {
@@ -77,31 +77,47 @@
     },
     "sprint": {
       "subscribers": {
-        "current": 1,
+        "current": 2,
         "target": 10,
-        "pct": 10.0,
-        "remaining": 9
+        "pct": 20.0,
+        "remaining": 8
       },
       "views_90d": {
-        "current": 4434,
+        "current": 8158,
         "target": 10000,
-        "pct": 44.34,
-        "remaining": 5566
+        "pct": 81.58,
+        "remaining": 1842
       }
     },
     "top_videos": [
       {
+        "video_id": "1dvTmF3by7U",
+        "title": "Keciduk Interpol Karena Rekening Anomali! #Shorts",
+        "views": 1319,
+        "likes": 13,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/1dvTmF3by7U"
+      },
+      {
         "video_id": "PjmQnDWU8pY",
         "title": "Panduan Memahami Matematika dan Berpikir Kritis",
-        "views": 1247,
+        "views": 1252,
         "likes": 25,
         "comments": 0,
         "url": "https://youtube.com/shorts/PjmQnDWU8pY"
       },
       {
+        "video_id": "Jww55VWLCkQ",
+        "title": "Bedah Otak 100+ Pasien: Fakta Mengejutkan Dokter Saraf #Shorts",
+        "views": 1236,
+        "likes": 4,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/Jww55VWLCkQ"
+      },
+      {
         "video_id": "2Qc16nsTCDc",
         "title": "FAKTA YANG JARANG ORANG TAHU | Daud Tony Ramalkan Pulau Jawa Akan Dilanda Tsunami",
-        "views": 1112,
+        "views": 1115,
         "likes": 6,
         "comments": 0,
         "url": "https://youtube.com/shorts/2Qc16nsTCDc"
@@ -109,26 +125,115 @@
       {
         "video_id": "iSeQI4QqGCM",
         "title": "OPENING HIGHLIGHT PALING SERU | Daud Tony Ramalkan Pulau Jawa Akan Dilanda Tsunami",
-        "views": 960,
+        "views": 969,
         "likes": 10,
         "comments": 0,
         "url": "https://youtube.com/shorts/iSeQI4QqGCM"
+      }
+    ]
+  },
+  "social_media": {
+    "ok": true,
+    "brand_name": "Anada Store / UKI Shōten",
+    "brand_promise": "Hal-hal menarik yang membuat kita lebih pintar setiap hari.",
+    "auto_clone_active": true,
+    "daily_upload_slots": [
+      "12:00 WIB",
+      "17:00 WIB",
+      "20:30 WIB"
+    ],
+    "daily_touchpoints": 9,
+    "monthly_touchpoints": 270,
+    "total_platforms": 3,
+    "platforms": {
+      "instagram": {
+        "platform": "instagram",
+        "name": "Instagram Reels",
+        "username": "@ukishoten",
+        "display_name": "Anada Store | Sains & AI",
+        "connected": true,
+        "account_id": "71231571265",
+        "followers": 0,
+        "target_milestone": 1000,
+        "session_type": "chrome_web_session",
+        "status": "Terhubung via Chrome Web Session",
+        "auto_clone": "Aktif (Reels 9:16)",
+        "bio": "🧠 Hal-hal menarik yang bikin pintar tiap hari.\n🔬 Sains Tubuh • Fenomena Alam • AI Praktis\n✨ Seri edukasi baru tiap hari\n👇 Follow @ukishoten!",
+        "profile_url": "https://www.instagram.com/ukishoten/"
+      },
+      "tiktok": {
+        "platform": "tiktok",
+        "name": "TikTok Video",
+        "username": "@ukishoten",
+        "display_name": "Anada Store",
+        "connected": true,
+        "account_id": "7713638621845537793",
+        "followers": 0,
+        "target_milestone": 1000,
+        "session_type": "chrome_web_session",
+        "status": "Terhubung via Chrome Web Session",
+        "auto_clone": "Aktif (TikTok Video 9:16)",
+        "bio": "Hal-hal menarik yang bikin kita lebih pintar setiap hari. Sains Tubuh, Fenomena Alam & AI Praktis. Follow @ukishoten!",
+        "profile_url": "https://www.tiktok.com/@ukishoten"
+      },
+      "youtube": {
+        "platform": "youtube",
+        "name": "YouTube Shorts",
+        "channel_name": "Anada Store",
+        "connected": true,
+        "subscribers": "2",
+        "target_milestone": 500,
+        "status": "Terhubung (YouTube Data API v3)",
+        "auto_clone": "Master Source",
+        "channel_url": "https://www.youtube.com/@AnadaStore"
+      }
+    },
+    "content_series": [
+      {
+        "title": "Apa yang Terjadi di Dalam Tubuhmu?",
+        "niche": "Sains Biologi & Tubuh Manusia",
+        "sample_topics": [
+          "sendawa",
+          "cegukan",
+          "bersin",
+          "mimpi",
+          "menguap",
+          "siklus fokus otak"
+        ],
+        "editorial_share": "30%"
       },
       {
-        "video_id": "XVq3Fg97H6E",
-        "title": "Kenapa Belajar Kuliah Nggak Harus Rumit?",
-        "views": 313,
-        "likes": 8,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/XVq3Fg97H6E"
+        "title": "Kenapa Alam Bisa Begitu?",
+        "niche": "Geofisika & Fenomena Alam",
+        "sample_topics": [
+          "awan berton-ton tak jatuh",
+          "hujan & petir",
+          "pelangi ganda",
+          "gempa bumi",
+          "ombak laut"
+        ],
+        "editorial_share": "25%"
       },
       {
-        "video_id": "Ikll0FGhB0o",
-        "title": "FAKTA YANG JARANG ORANG TAHU #Shorts",
-        "views": 257,
-        "likes": 1,
-        "comments": 0,
-        "url": "https://youtube.com/shorts/Ikll0FGhB0o"
+        "title": "AI dalam Kehidupan Nyata",
+        "niche": "Teknologi Praktis & Produktivitas",
+        "sample_topics": [
+          "AI untuk belajar & skripsi",
+          "otomasi kerjaan rutin",
+          "bikin video dalam 5 menit",
+          "prompt rahasia"
+        ],
+        "editorial_share": "25%"
+      },
+      {
+        "title": "Kok Bisa, Ya?",
+        "niche": "Misteri Sehari-hari & Sains Kritis",
+        "sample_topics": [
+          "kenapa kopi bikin melek",
+          "kenapa layar HP bikin susah tidur",
+          "kenapa gula bikin ketagihan"
+        ],
+        "editorial_share": "20%"
       }
     ]
   },
@@ -137,31 +242,31 @@
     "hostname": "Apex-UKI-Core",
     "battery": {
       "available": true,
-      "percent": 100,
+      "percent": 61,
       "status": "Charging",
       "is_charging": true,
-      "badge": "100% (Charging)"
+      "badge": "61% (Charging)"
     },
     "connection": {
       "status": "Online (Terhubung)",
       "online": true,
-      "latency_ms": 23.0,
+      "latency_ms": 20.0,
       "mode": "Remote Public Telemetry (Akses Global)"
     },
     "ram": {
       "total_gb": 7.49,
-      "used_gb": 5.58,
-      "free_gb": 1.91,
-      "percent": 74.6,
+      "used_gb": 5.34,
+      "free_gb": 2.15,
+      "percent": 71.3,
       "swap_total_gb": 2.0,
-      "swap_used_gb": 1.12,
-      "swap_percent": 56.1
+      "swap_used_gb": 1.23,
+      "swap_percent": 61.3
     },
     "rom": {
       "total_gb": 233.2,
-      "used_gb": 78.8,
-      "free_gb": 142.4,
-      "percent": 33.8
+      "used_gb": 109.3,
+      "free_gb": 112.0,
+      "percent": 46.9
     },
     "temperature": {
       "cpu_c": 79.0,
@@ -170,7 +275,7 @@
         {
           "zone": "thermal_zone2",
           "type": "SEN2",
-          "temp_c": 47.0
+          "temp_c": 49.0
         },
         {
           "zone": "thermal_zone0",
@@ -180,12 +285,12 @@
         {
           "zone": "thermal_zone5",
           "type": "iwlwifi_1",
-          "temp_c": 59.0
+          "temp_c": 61.0
         },
         {
           "zone": "thermal_zone3",
           "type": "SEN3",
-          "temp_c": 45.0
+          "temp_c": 46.0
         },
         {
           "zone": "thermal_zone1",
@@ -201,10 +306,10 @@
     },
     "cpu": {
       "cores": 4,
-      "load_1m": 9.67,
-      "load_5m": 10.47,
-      "load_15m": 9.19,
-      "uptime_hours": 3.6
+      "load_1m": 11.33,
+      "load_5m": 10.65,
+      "load_15m": 9.11,
+      "uptime_hours": 2.6
     },
     "services": {
       "uki-backend": "active",
@@ -213,18 +318,74 @@
     }
   },
   "tasks": {
-    "total": 51,
+    "total": 58,
     "status_breakdown": {
       "DONE": 1,
-      "blocked": 19,
-      "done": 29,
+      "blocked": 23,
+      "done": 30,
       "failed": 1,
-      "ready_for_review": 1
+      "ready_for_review": 3
     },
-    "completed": 30,
+    "completed": 31,
     "running": 0,
     "queued": 0,
     "recent_tasks": [
+      {
+        "id": 112,
+        "agent": "HIKARI",
+        "title": "ubah tugas hana jadi Lead Scriptwriter & Storyboard",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-29T16:26:51+00:00"
+      },
+      {
+        "id": 111,
+        "agent": "UKI",
+        "title": "[KURO] Tidak boleh memotong paksa tepat 46 detik atau menambah filler untuk memenuhi durasi.\n ● Bila clip diawali kat",
+        "priority": "P1",
+        "status": "READY_FOR_REVIEW",
+        "updated_at": "2026-11-29T14:59:51+00:00"
+      },
+      {
+        "id": 110,
+        "agent": "KURO",
+        "title": "● Jika usia >=72 jam dan views <=5: flag investigasi, cek visibilitas, processing, restrictions, shown_in_feed",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-29T14:59:41+00:00"
+      },
+      {
+        "id": 109,
+        "agent": "UKI",
+        "title": "[KURO] Animate stomach gas accumulation.\nAnimate sphincter relaxation.\nAnimate gas release.\nAnimate CTA.\nRender previ",
+        "priority": "P1",
+        "status": "READY_FOR_REVIEW",
+        "updated_at": "2026-11-26T16:09:09+00:00"
+      },
+      {
+        "id": 108,
+        "agent": "UKI",
+        "title": "[KURO] ESOPHAGUS_01 Model kerongkongan dengan deformation rig\nSTOMACH_01 Model lambung dengan tekstur interior\nLES_01",
+        "priority": "P1",
+        "status": "DONE",
+        "updated_at": "2026-11-26T15:59:14+00:00"
+      },
+      {
+        "id": 107,
+        "agent": "UKI",
+        "title": "[HIKARI] Slow orbit.\nExtreme close-up gas bubbles.\nOn-screen text:\nGAS MULAI TERKUMPUL\nSound design:\nSoft bubbling.\nCar",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-26T15:35:45+00:00"
+      },
+      {
+        "id": 106,
+        "agent": "KARASU",
+        "title": "Upload ini sekarang",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-25T11:09:55+00:00"
+      },
       {
         "id": 105,
         "agent": "UKI",
@@ -264,73 +425,17 @@
         "priority": "P1",
         "status": "BLOCKED",
         "updated_at": "2026-11-23T03:05:51+00:00"
-      },
-      {
-        "id": 100,
-        "agent": "HIKARI",
-        "title": "Saya ingin upload hasil clip dari video ini",
-        "priority": "P1",
-        "status": "BLOCKED",
-        "updated_at": "2026-11-22T10:14:21+00:00"
-      },
-      {
-        "id": 99,
-        "agent": "HIKARI",
-        "title": "Tolong kirim video hasil clip hari ini kesini",
-        "priority": "P1",
-        "status": "DONE",
-        "updated_at": "2026-11-22T10:12:47+00:00"
-      },
-      {
-        "id": 98,
-        "agent": "KARASU",
-        "title": "Buka blokir, owner ingin video diupload semua",
-        "priority": "P1",
-        "status": "BLOCKED",
-        "updated_at": "2026-11-22T10:10:34+00:00"
-      },
-      {
-        "id": 97,
-        "agent": "KURO",
-        "title": "semua hasil klip dan kode project mya",
-        "priority": "P1",
-        "status": "DONE",
-        "updated_at": "2026-11-22T09:36:31+00:00"
-      },
-      {
-        "id": 96,
-        "agent": "HIKARI",
-        "title": "hasil clip",
-        "priority": "P1",
-        "status": "DONE",
-        "updated_at": "2026-11-22T04:40:43+00:00"
-      },
-      {
-        "id": 95,
-        "agent": "KARASU",
-        "title": "referensi editing https://youtube.com/shorts/PjmQnDWU8pY?si=8kRAW7Xb0f7Afb1x",
-        "priority": "P1",
-        "status": "BLOCKED",
-        "updated_at": "2026-11-21T23:27:32+00:00"
-      },
-      {
-        "id": 94,
-        "agent": "UKI",
-        "title": "bisakah aku menambah aturan atau memberi referensi untuk editing konten baru",
-        "priority": "P1",
-        "status": "BLOCKED",
-        "updated_at": "2026-11-21T23:26:31+00:00"
       }
     ],
     "agents": {
       "uki": 18,
       "sora": 3,
       "mikan": 1,
-      "hikari": 8,
-      "karasu": 12,
+      "hikari": 10,
+      "karasu": 13,
       "hana": 1,
       "shiro": 1,
-      "kuro": 3,
+      "kuro": 7,
       "fumi": 4
     }
   },
@@ -338,53 +443,53 @@
     "clipping_recommendations": [
       {
         "id": "sched_1",
-        "title": "Bedah Otak 100+ Pasien: Fakta Mengejutkan Dokter Saraf #Shorts",
-        "source": "Antrean Jadwal (2026-11-24 12:00 WIB)",
-        "reason": "Lebih dari 100 pasien sudah ditangani dokter bedah saraf ini — dan fakta di balik cara kerja otak manusia ternyata bikin kaget!",
-        "target_product": "Buku Atomic Habits - James Clear (Komisi XTRA)",
-        "product_url": "https://s.shopee.co.id/50aqgnsKIs",
-        "hook": "Lebih dari 100 pasien sudah ditangani dokter bedah saraf ini — dan fakta di balik cara kerja otak ma",
+        "title": "HARGA 100. SUPPLY AND DEMAND KAN. HEEH #Shorts",
+        "source": "Antrean Jadwal (2026-11-30 12:00 WIB)",
+        "reason": "harga 100. Supply and demand kan. Heeh. Tapi pertanyaan yang paling pentingnya, apakah the next shiny thing ini emang beneran shiny atau enggak? Jangan-jangan d...",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "harga 100. Supply and demand kan. Heeh. Tapi pertanyaan yang paling pentingnya, apakah the next shin",
         "status": "Terjadwal Upload"
       },
       {
         "id": "sched_2",
-        "title": "Strategi 20 Menit Kerja Fokus Biar Otak Nggak Overload #Shorts",
-        "source": "Antrean Jadwal (2026-11-24 17:30 WIB)",
-        "reason": "Kenapa otak cepat lelah saat multitasking? Ini strategi 20 menit pertama agar fokus tetap tajam menurut dokter bedah saraf!",
-        "target_product": "Buku Atomic Habits - James Clear (Komisi XTRA)",
-        "product_url": "https://s.shopee.co.id/50aqgnsKIs",
-        "hook": "Kenapa otak cepat lelah saat multitasking? Ini strategi 20 menit pertama agar fokus tetap tajam menu",
+        "title": "DI SALAH SATU INTERVIEW-NYA ELON MUSK DENGAN #Shorts",
+        "source": "Antrean Jadwal (2026-11-30 17:30 WIB)",
+        "reason": "Di salah satu interview-nya Elon Musk dengan BBC kalau enggak salah Heeh. dia mengeluarkan sebuah statement bahwa di tahun 2036 10 tahun dari sekarang Heeh. uan...",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "Di salah satu interview-nya Elon Musk dengan BBC kalau enggak salah Heeh. dia mengeluarkan sebuah st",
         "status": "Terjadwal Upload"
       },
       {
         "id": "sched_3",
-        "title": "Kenapa Otak Cepat Kehilangan Fokus? Ini Penjelasannya #Shorts",
-        "source": "Antrean Jadwal (2026-11-24 19:30 WIB)",
-        "reason": "Saat otak kehilangan atensi, pemicu baru langsung mengambil alih konsentrasi kita. Simak cara melatih ulang fokus otak!",
-        "target_product": "Buku Atomic Habits - James Clear (Komisi XTRA)",
-        "product_url": "https://s.shopee.co.id/50aqgnsKIs",
-        "hook": "Saat otak kehilangan atensi, pemicu baru langsung mengambil alih konsentrasi kita. Simak cara melati",
+        "title": "DI SANA TUH ADA 1.000 STARTUP PITCHING #Shorts",
+        "source": "Antrean Jadwal (2026-11-30 19:30 WIB)",
+        "reason": "Di sana tuh ada 1.000 startup pitching dari jam 09.00 pagi sampai jam berapa jam 02.00 pagi kalau enggak salah, ke investor dan investor enggak skip satupun. Wo...",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "Di sana tuh ada 1.000 startup pitching dari jam 09.00 pagi sampai jam berapa jam 02.00 pagi kalau en",
         "status": "Terjadwal Upload"
       },
       {
-        "id": "pend_4",
-        "title": "Ending Paling Kocak Vior vs Coki & Kiesha! — Part 3 #Shorts",
-        "source": "Manifest Antrean @AnadaStore",
-        "reason": "Video Shorts hasil produksi siap distribusi + link Shopee otomatis.",
+        "id": "sched_4",
+        "title": "ENGGAK SUKA ITU YA IYALAH GAMPANG BUAT #Shorts",
+        "source": "Antrean Jadwal (2026-12-01 12:00 WIB)",
+        "reason": "enggak suka itu ya iyalah gampang buat lu nahan itu gimana sih? Ini contoh aturan sekolah jam 07.00 masuk gitu kan. Nah korbannya gua. Gitu. [tertawa] Oh gua bu...",
         "target_product": "Wardah Official Shop / Katalog Anada Store",
         "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
-        "hook": "Ending Paling Kocak Vior vs Coki & Kiesha! — Part 3 #Shorts",
-        "status": "Siap Tayang"
+        "hook": "enggak suka itu ya iyalah gampang buat lu nahan itu gimana sih? Ini contoh aturan sekolah jam 07.00 ",
+        "status": "Terjadwal Upload"
       },
       {
-        "id": "pend_5",
-        "title": "Kenapa Viral Jadi Kang Timpa? Ft. Raymond Chin #Shorts",
-        "source": "Manifest Antrean @AnadaStore",
-        "reason": "Video Shorts hasil produksi siap distribusi + link Shopee otomatis.",
+        "id": "sched_5",
+        "title": "GINI. KENAPA SEGALA MACAM BISA NGERTI. TAPI #Shorts",
+        "source": "Antrean Jadwal (2026-12-01 17:30 WIB)",
+        "reason": "gini. Kenapa segala macam bisa ngerti. Tapi bukan berarti itu alat justifikasi untuk oh kan kita memang dibuat begitu gitu. Kita untuk jadi begitu jadi gua Ya k...",
         "target_product": "Wardah Official Shop / Katalog Anada Store",
         "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
-        "hook": "Kenapa Viral Jadi Kang Timpa? Ft. Raymond Chin #Shorts",
-        "status": "Siap Tayang"
+        "hook": "gini. Kenapa segala macam bisa ngerti. Tapi bukan berarti itu alat justifikasi untuk oh kan kita mem",
+        "status": "Terjadwal Upload"
       }
     ],
     "faceless_video_concepts": [
@@ -481,9 +586,9 @@
     ]
   },
   "catalog": {
-    "total_active": 9,
-    "total_archived": 0,
-    "last_refreshed_wib": "2026-11-23 14:40 WIB",
+    "total_active": 7,
+    "total_archived": 2,
+    "last_refreshed_wib": "2026-11-30 00:48 WIB",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -493,20 +598,18 @@
     ],
     "active_campaigns": [
       "PHOENIX PHONE — Aksesoris HP & Fast Charging",
-      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
-      "Wardah Official Shop — Brand Day Paragon",
-      "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml"
+      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
     "expiring_soon": [],
     "trend_signals": [
-      "danantara",
-      "tim nasional sepak bola vietnam",
-      "tanggal merah 2027",
-      "victor dethan",
-      "dr",
-      "korupsi",
-      "2030",
-      "brentford vs everton"
+      "city vs",
+      "kai havertz",
+      "twente",
+      "white",
+      "anthony gordon",
+      "taylor",
+      "abdukodir khusanov",
+      "sampdoria vs cremonese"
     ],
     "detected_gaps": [
       "Kebutuhan Video AI/Coding: Keyboard/Mouse Wireless atau USB Hub Desk",
@@ -521,8 +624,8 @@
         "url": "https://s.shopee.co.id/5VX7Iuib9a",
         "is_campaign": true,
         "campaign_end": null,
-        "trend_score": 84.0,
-        "demand_matches": 1
+        "trend_score": 80.0,
+        "demand_matches": 0
       },
       {
         "name": "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
@@ -535,34 +638,14 @@
         "demand_matches": 0
       },
       {
-        "name": "Wardah Official Shop — Brand Day Paragon",
-        "category": "Campaign & Promo",
-        "commission": "15% (Brand Day Paragon)",
-        "url": "https://s.shopee.co.id/4VeaCnAfLI",
-        "is_campaign": true,
-        "campaign_end": "2026-11-27",
-        "trend_score": 57.5,
-        "demand_matches": 0
-      },
-      {
-        "name": "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml",
-        "category": "Campaign & Promo",
-        "commission": "15% (Komisi XTRA)",
-        "url": "https://s.shopee.co.id/114hwlW6FO",
-        "is_campaign": true,
-        "campaign_end": "2026-11-27",
-        "trend_score": 57.5,
-        "demand_matches": 0
-      },
-      {
         "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
         "category": "AI & Laptop",
         "commission": "15%",
         "url": "https://s.shopee.co.id/Lp18HPn98",
         "is_campaign": false,
         "campaign_end": null,
-        "trend_score": 42.5,
-        "demand_matches": 10
+        "trend_score": 62.5,
+        "demand_matches": 16
       },
       {
         "name": "Buku Atomic Habits - James Clear (Komisi XTRA)",
@@ -572,7 +655,27 @@
         "is_campaign": false,
         "campaign_end": null,
         "trend_score": 38.5,
-        "demand_matches": 16
+        "demand_matches": 20
+      },
+      {
+        "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
+        "category": "Bisnis & UMKM",
+        "commission": "10%",
+        "url": "https://s.shopee.co.id/8fU93pxHyo",
+        "is_campaign": false,
+        "campaign_end": null,
+        "trend_score": 29.0,
+        "demand_matches": 6
+      },
+      {
+        "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+        "category": "Podcast & Konten",
+        "commission": "13%",
+        "url": "https://s.shopee.co.id/AAIwqYWjPY",
+        "is_campaign": false,
+        "campaign_end": null,
+        "trend_score": 26.5,
+        "demand_matches": 5
       }
     ]
   },
@@ -580,6 +683,8 @@
     "public_dashboard": "https://adiprast13-ship-it.github.io/anada-store-katalog/dashboard.html",
     "microsite_katalog": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
     "youtube_channel": "https://www.youtube.com/@AnadaStore",
+    "instagram_profile": "https://www.instagram.com/ukishoten/",
+    "tiktok_profile": "https://www.tiktok.com/@ukishoten",
     "shopee_wardah_campaign": "https://s.shopee.co.id/4VeaCnAfLI"
   }
 }
