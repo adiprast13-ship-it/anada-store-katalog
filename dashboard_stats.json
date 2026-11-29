@@ -1,32 +1,32 @@
 {
   "ok": true,
-  "timestamp": "2026-11-30 01:22:01 WIB",
-  "iso_timestamp": "2026-11-29T18:22:01Z",
+  "timestamp": "2026-11-30 01:34:04 WIB",
+  "iso_timestamp": "2026-11-29T18:34:04Z",
   "youtube_monetization": {
     "ok": true,
     "channel_id": "UCXBg06RdQPe2PqTyTF694Aw",
     "channel_title": "Anada Store",
     "channel_handle": "@anadastore",
     "channel_url": "https://www.youtube.com/@AnadaStore",
-    "fetched_epoch": 1795975925.435552,
-    "synced_wib": "2026-11-30 01:12 WIB",
-    "subscribers": 2,
-    "total_views": 8158,
+    "fetched_epoch": 1795976829.6746035,
+    "synced_wib": "2026-11-30 01:27 WIB",
+    "subscribers": 3,
+    "total_views": 8160,
     "total_videos": 42,
     "uploads_90d": 42,
-    "views_90d": 8158,
-    "total_likes": 77,
-    "total_comments": 0,
-    "avg_views_per_video": 194.2,
+    "views_90d": 8160,
+    "total_likes": 78,
+    "total_comments": 1,
+    "avg_views_per_video": 194.3,
     "watch_hours_365d": null,
     "watch_hours_note": "Cek di YouTube Studio > Earn (butuh scope Analytics API)",
     "tier1": {
       "name": "Tier 1 YPP Awal (Shopping Affiliate, Super Thanks & Membership)",
       "subscribers": {
-        "current": 2,
+        "current": 3,
         "target": 500,
-        "pct": 0.4,
-        "remaining": 498,
+        "pct": 0.6,
+        "remaining": 497,
         "met": false
       },
       "uploads_90d": {
@@ -37,10 +37,10 @@
         "met": true
       },
       "shorts_views_90d": {
-        "current": 8158,
+        "current": 8160,
         "target": 3000000,
         "pct": 0.27,
-        "remaining": 2991842,
+        "remaining": 2991840,
         "met": false
       },
       "watch_hours_365d": {
@@ -54,17 +54,17 @@
     "tier2": {
       "name": "Tier 2 YPP Penuh (Iklan AdSense & Bagi Hasil Shorts Feed)",
       "subscribers": {
-        "current": 2,
+        "current": 3,
         "target": 1000,
-        "pct": 0.2,
-        "remaining": 998,
+        "pct": 0.3,
+        "remaining": 997,
         "met": false
       },
       "shorts_views_90d": {
-        "current": 8158,
+        "current": 8160,
         "target": 10000000,
         "pct": 0.08,
-        "remaining": 9991842,
+        "remaining": 9991840,
         "met": false
       },
       "watch_hours_365d": {
@@ -77,16 +77,16 @@
     },
     "sprint": {
       "subscribers": {
-        "current": 2,
+        "current": 3,
         "target": 10,
-        "pct": 20.0,
-        "remaining": 8
+        "pct": 30.0,
+        "remaining": 7
       },
       "views_90d": {
-        "current": 8158,
+        "current": 8160,
         "target": 10000,
-        "pct": 81.58,
-        "remaining": 1842
+        "pct": 81.6,
+        "remaining": 1840
       }
     },
     "top_videos": [
@@ -184,7 +184,7 @@
         "name": "YouTube Shorts",
         "channel_name": "Anada Store",
         "connected": true,
-        "subscribers": "2",
+        "subscribers": "3",
         "target_milestone": 500,
         "status": "Terhubung (YouTube Data API v3)",
         "auto_clone": "Master Source",
@@ -246,34 +246,34 @@
     "hostname": "Apex-UKI-Core",
     "battery": {
       "available": true,
-      "percent": 84,
+      "percent": 89,
       "status": "Charging",
       "is_charging": true,
-      "badge": "84% (Charging)"
+      "badge": "89% (Charging)"
     },
     "connection": {
       "status": "Online (Terhubung)",
       "online": true,
-      "latency_ms": 35.8,
+      "latency_ms": 20.2,
       "mode": "Remote Public Telemetry (Akses Global)"
     },
     "ram": {
       "total_gb": 7.49,
-      "used_gb": 5.59,
-      "free_gb": 1.9,
-      "percent": 74.7,
+      "used_gb": 5.07,
+      "free_gb": 2.42,
+      "percent": 67.7,
       "swap_total_gb": 2.0,
-      "swap_used_gb": 1.24,
-      "swap_percent": 62.0
+      "swap_used_gb": 1.62,
+      "swap_percent": 80.9
     },
     "rom": {
       "total_gb": 233.2,
-      "used_gb": 109.3,
+      "used_gb": 109.4,
       "free_gb": 111.9,
       "percent": 46.9
     },
     "temperature": {
-      "cpu_c": 81.0,
+      "cpu_c": 80.0,
       "status": "Hangat (Aktif AI)",
       "zones": [
         {
@@ -289,7 +289,7 @@
         {
           "zone": "thermal_zone5",
           "type": "iwlwifi_1",
-          "temp_c": 61.0
+          "temp_c": 58.0
         },
         {
           "zone": "thermal_zone3",
@@ -304,16 +304,16 @@
         {
           "zone": "thermal_zone6",
           "type": "x86_pkg_temp",
-          "temp_c": 81.0
+          "temp_c": 80.0
         }
       ]
     },
     "cpu": {
       "cores": 4,
-      "load_1m": 10.14,
-      "load_5m": 8.8,
-      "load_15m": 8.76,
-      "uptime_hours": 3.0
+      "load_1m": 10.48,
+      "load_5m": 9.96,
+      "load_15m": 9.64,
+      "uptime_hours": 3.2
     },
     "services": {
       "uki-backend": "active",
@@ -447,6 +447,16 @@
     "clipping_recommendations": [
       {
         "id": "sched_1",
+        "title": "Kenapa Cegukan & Cara Stop 10 Detik #Shorts",
+        "source": "Antrean Jadwal (12:00 WIB)",
+        "reason": "Jangan minum air terbalik! Ini cara medis hentikan cegukan dalam 10 detik.",
+        "target_product": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+        "product_url": "https://s.shopee.co.id/70Lv4oFXm2",
+        "hook": "Jangan minum air terbalik! Ini cara medis hentikan cegukan dalam 10 detik.",
+        "status": "Terjadwal Upload"
+      },
+      {
+        "id": "sched_2",
         "title": "HARGA 100. SUPPLY AND DEMAND KAN. HEEH #Shorts",
         "source": "Antrean Jadwal (2026-11-30 12:00 WIB)",
         "reason": "harga 100. Supply and demand kan. Heeh. Tapi pertanyaan yang paling pentingnya, apakah the next shiny thing ini emang beneran shiny atau enggak? Jangan-jangan d...",
@@ -456,7 +466,17 @@
         "status": "Terjadwal Upload"
       },
       {
-        "id": "sched_2",
+        "id": "sched_3",
+        "title": "Awan 500 Ton Tak Jatuh ke Tanah #Shorts",
+        "source": "Antrean Jadwal (17:00 WIB)",
+        "reason": "Satu awan di langit beratnya 500 ton atau 100 gajah! Tapi kenapa gak jatuh menimpa kita?",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "Satu awan di langit beratnya 500 ton atau 100 gajah! Tapi kenapa gak jatuh menimpa kita?",
+        "status": "Terjadwal Upload"
+      },
+      {
+        "id": "sched_4",
         "title": "DI SALAH SATU INTERVIEW-NYA ELON MUSK DENGAN #Shorts",
         "source": "Antrean Jadwal (2026-11-30 17:30 WIB)",
         "reason": "Di salah satu interview-nya Elon Musk dengan BBC kalau enggak salah Heeh. dia mengeluarkan sebuah statement bahwa di tahun 2036 10 tahun dari sekarang Heeh. uan...",
@@ -466,33 +486,13 @@
         "status": "Terjadwal Upload"
       },
       {
-        "id": "sched_3",
+        "id": "sched_5",
         "title": "DI SANA TUH ADA 1.000 STARTUP PITCHING #Shorts",
         "source": "Antrean Jadwal (2026-11-30 19:30 WIB)",
         "reason": "Di sana tuh ada 1.000 startup pitching dari jam 09.00 pagi sampai jam berapa jam 02.00 pagi kalau enggak salah, ke investor dan investor enggak skip satupun. Wo...",
         "target_product": "Wardah Official Shop / Katalog Anada Store",
         "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
         "hook": "Di sana tuh ada 1.000 startup pitching dari jam 09.00 pagi sampai jam berapa jam 02.00 pagi kalau en",
-        "status": "Terjadwal Upload"
-      },
-      {
-        "id": "sched_4",
-        "title": "ENGGAK SUKA ITU YA IYALAH GAMPANG BUAT #Shorts",
-        "source": "Antrean Jadwal (2026-12-01 12:00 WIB)",
-        "reason": "enggak suka itu ya iyalah gampang buat lu nahan itu gimana sih? Ini contoh aturan sekolah jam 07.00 masuk gitu kan. Nah korbannya gua. Gitu. [tertawa] Oh gua bu...",
-        "target_product": "Wardah Official Shop / Katalog Anada Store",
-        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
-        "hook": "enggak suka itu ya iyalah gampang buat lu nahan itu gimana sih? Ini contoh aturan sekolah jam 07.00 ",
-        "status": "Terjadwal Upload"
-      },
-      {
-        "id": "sched_5",
-        "title": "GINI. KENAPA SEGALA MACAM BISA NGERTI. TAPI #Shorts",
-        "source": "Antrean Jadwal (2026-12-01 17:30 WIB)",
-        "reason": "gini. Kenapa segala macam bisa ngerti. Tapi bukan berarti itu alat justifikasi untuk oh kan kita memang dibuat begitu gitu. Kita untuk jadi begitu jadi gua Ya k...",
-        "target_product": "Wardah Official Shop / Katalog Anada Store",
-        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
-        "hook": "gini. Kenapa segala macam bisa ngerti. Tapi bukan berarti itu alat justifikasi untuk oh kan kita mem",
         "status": "Terjadwal Upload"
       }
     ],
@@ -624,7 +624,7 @@
   "catalog": {
     "total_active": 7,
     "total_archived": 2,
-    "last_refreshed_wib": "2026-11-30 01:18 WIB",
+    "last_refreshed_wib": "2026-11-30 01:23 WIB",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -638,14 +638,14 @@
     ],
     "expiring_soon": [],
     "trend_signals": [
+      "max dowman",
       "gil vicente",
       "taiwan elections",
       "f1",
+      "celta vigo",
       "sevilla",
       "psis semarang",
-      "city vs",
-      "twente",
-      "white"
+      "deportivo de la coruna vs fc barcelona standings"
     ],
     "detected_gaps": [
       "Kebutuhan Video AI/Coding: Keyboard/Mouse Wireless atau USB Hub Desk",
