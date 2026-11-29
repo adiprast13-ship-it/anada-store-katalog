@@ -4,6 +4,11 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
+      "title": "GUA BARU KEBUKA MATANYA, GILA NIH AI #Shorts",
+      "video_id": "VLe3_LqcXD0",
+      "url": "https://youtube.com/shorts/VLe3_LqcXD0"
+    },
+    {
       "title": "ORANG ADA TAKDIRNYA, ADA BAKATNYA, ADA APA #Shorts",
       "video_id": "AtqQB272ih4",
       "url": "https://youtube.com/shorts/AtqQB272ih4"
@@ -27,11 +32,6 @@
       "title": "SEKARANG DENGAN GOFOOD 24 JAM, BEH, LU #Shorts",
       "video_id": "0ZxVGy1laDM",
       "url": "https://youtube.com/shorts/0ZxVGy1laDM"
-    },
-    {
-      "title": "NAH, TAPI ADA SATU YANG GUE ITU #Shorts",
-      "video_id": "8G3Ws4YWGSE",
-      "url": "https://youtube.com/shorts/8G3Ws4YWGSE"
     }
   ],
   "products": [
@@ -90,63 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "campaign_wardah_mall",
-      "category": "Campaign & Promo",
-      "icon": "✨",
-      "accent": "#f472b6",
-      "price": "Brand Day 22–27 Nov",
-      "sold": "Shopee Mall",
-      "badge": "Brand Day • Komisi XTRA 15%",
-      "commission": "15% (Brand Day Paragon)",
-      "name": "Wardah Official Shop — Brand Day Paragon",
-      "description": "Promo resmi Brand Day Paragon (22–27 Nov) di Shopee Mall: skincare, sunscreen, dan makeup original Wardah dengan ekstra diskon.",
-      "url": "https://s.shopee.co.id/4VeaCnAfLI",
-      "keywords": [
-        "wardah",
-        "skincare",
-        "sunscreen",
-        "makeup",
-        "perawatan",
-        "paragon",
-        "cantik",
-        "kulit",
-        "promo",
-        "brand day"
-      ],
-      "is_campaign": true,
-      "campaign_end": "2026-11-27",
-      "trend_score": 57.5,
-      "demand_matches": 0,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "campaign_wardah_spray",
-      "category": "Campaign & Promo",
-      "icon": "🧴",
-      "accent": "#fb7185",
-      "price": "Rp 87.220",
-      "sold": "10RB+ Terjual",
-      "badge": "Brand Day • 10RB+ Terjual",
-      "commission": "15% (Komisi XTRA)",
-      "name": "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml",
-      "description": "Setting spray unggulan Brand Day Paragon: tahan hingga 24 jam, transferproof & oil-control untuk aktivitas seharian.",
-      "url": "https://s.shopee.co.id/114hwlW6FO",
-      "keywords": [
-        "wardah",
-        "setting spray",
-        "makeup",
-        "skincare",
-        "tahan lama",
-        "glowing",
-        "perawatan"
-      ],
-      "is_campaign": true,
-      "campaign_end": "2026-11-27",
-      "trend_score": 57.5,
-      "demand_matches": 0,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "laptop_ai",
       "category": "AI & Laptop",
       "icon": "💻",
@@ -175,8 +118,8 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
-      "demand_matches": 17,
+      "trend_score": 62.5,
+      "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -304,14 +247,9 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-27 05:09 WIB",
-    "last_refreshed_iso": "2026-11-27T05:09:54+07:00",
+    "last_refreshed_wib": "2026-11-29 17:56 WIB",
+    "last_refreshed_iso": "2026-11-29T17:56:14+07:00",
     "seasonal_campaigns": [
-      {
-        "name": "Shopee Payday / Gajian Sale",
-        "tag": "gajian_sale",
-        "end_date": "2026-11-28"
-      },
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
         "tag": "hujan_voucher_desember",
@@ -319,41 +257,26 @@
       }
     ],
     "trend_signals": [
-      "real madrid c.f.",
-      "hoffenheim vs sturm",
-      "lyon vs lillestrom",
-      "twente",
-      "emas",
-      "mahkamah agung",
-      "balša sekulić",
-      "iran"
+      "ado vs utrecht",
+      "hai phong vs viettel fc",
+      "udinese",
+      "luka menalo",
+      "udinese vs fiorentina",
+      "isl",
+      "sunderland vs tottenham",
+      "persita vs persib standings"
     ],
-    "expiring_soon": [
-      {
-        "id": "campaign_wardah_mall",
-        "name": "Wardah Official Shop — Brand Day Paragon",
-        "campaign_end": "2026-11-27",
-        "days_left": 0
-      },
-      {
-        "id": "campaign_wardah_spray",
-        "name": "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml",
-        "campaign_end": "2026-11-27",
-        "days_left": 0
-      }
-    ],
+    "expiring_soon": [],
     "detected_gaps": [
       "Kebutuhan Video AI/Coding: Keyboard/Mouse Wireless atau USB Hub Desk",
       "Kebutuhan Video Kreator/Faceless: Tripod HP & Lampu LED Studio",
-      "Campaign Musiman Aktif: Shopee Payday / Gajian Sale (belum ada link promo di katalog)"
+      "Campaign Musiman Aktif: Misi Affiliate: Hujan Voucher Desember & 12.12 Sale (belum ada link promo di katalog)"
     ],
-    "total_active": 9,
-    "total_archived": 0,
+    "total_active": 7,
+    "total_archived": 2,
     "active_campaigns": [
       "PHOENIX PHONE — Aksesoris HP & Fast Charging",
-      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
-      "Wardah Official Shop — Brand Day Paragon",
-      "Wardah Longwear Skin-Setter Setting Spray Colorfit 80ml"
+      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
     "last_catalog_alert_date": "2026-11-26"
   }
