@@ -4,6 +4,16 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
+      "title": "HARGA 100. SUPPLY AND DEMAND KAN. HEEH #Shorts",
+      "video_id": "ruwTaKa_9bo",
+      "url": "https://youtube.com/shorts/ruwTaKa_9bo"
+    },
+    {
+      "title": "Kenapa Cegukan & Cara Stop 10 Detik #Shorts",
+      "video_id": "oUtDkHyagbA",
+      "url": "https://youtube.com/shorts/oUtDkHyagbA"
+    },
+    {
       "title": "Reff Never Gonna Give You Up 4K: Kena Rickroll L #Shorts",
       "video_id": "pgMk6Q0xdxM",
       "url": "https://youtube.com/shorts/pgMk6Q0xdxM"
@@ -22,16 +32,6 @@
       "title": "ORANG ADA TAKDIRNYA, ADA BAKATNYA, ADA APA #Shorts",
       "video_id": "AtqQB272ih4",
       "url": "https://youtube.com/shorts/AtqQB272ih4"
-    },
-    {
-      "title": "SEBENARNYA GIMANA PUN JUGA KETIKA LO MAU #Shorts",
-      "video_id": "uHnBgv8cG5I",
-      "url": "https://youtube.com/shorts/uHnBgv8cG5I"
-    },
-    {
-      "title": "BUTUH ENERGI PER POUND BASIS, NGERTI ENGGAK #Shorts",
-      "video_id": "4kzbWj7m4uk",
-      "url": "https://youtube.com/shorts/4kzbWj7m4uk"
     }
   ],
   "products": [
@@ -118,7 +118,7 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
+      "trend_score": 62.5,
       "demand_matches": 19,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-30 07:19 WIB",
-    "last_refreshed_iso": "2026-11-30T07:19:11+07:00",
+    "last_refreshed_wib": "2026-11-30 13:19 WIB",
+    "last_refreshed_iso": "2026-11-30T13:19:17+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "netanyahu",
-      "knicks vs hawks",
-      "tim nasional sepak bola wanita bhutan",
-      "darurat",
-      "boca juniors vs gimnasia",
-      "kejuaraan bulu tangkis internasional syed modi",
-      "kalender desember 2026",
-      "identitas kependudukan digital"
+      "gempa bumi",
+      "pramono anung",
+      "rekrutmen tni",
+      "sinar mas",
+      "cek bansos pkh",
+      "ulta levenia",
+      "jakarta",
+      "formasi cpns kementerian kesehatan"
     ],
     "expiring_soon": [],
     "detected_gaps": [
