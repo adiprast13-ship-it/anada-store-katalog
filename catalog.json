@@ -118,8 +118,36 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
+      "trend_score": 62.5,
       "demand_matches": 19,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "podcast_konten",
+      "category": "Podcast & Konten",
+      "icon": "🎙️",
+      "accent": "#a78bfa",
+      "price": "Rp 79.900",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Kreator • 13%",
+      "commission": "13%",
+      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
+      "url": "https://s.shopee.co.id/AAIwqYWjPY",
+      "keywords": [
+        "podcast",
+        "mic",
+        "mikrofon",
+        "rekam",
+        "kreator",
+        "konten",
+        "faceless",
+        "editing",
+        "video"
+      ],
+      "is_campaign": false,
+      "trend_score": 50.5,
+      "demand_matches": 6,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -154,35 +182,7 @@
       ],
       "is_campaign": false,
       "trend_score": 38.5,
-      "demand_matches": 19,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "podcast_konten",
-      "category": "Podcast & Konten",
-      "icon": "🎙️",
-      "accent": "#a78bfa",
-      "price": "Rp 79.900",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Kreator • 13%",
-      "commission": "13%",
-      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
-      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
-      "url": "https://s.shopee.co.id/AAIwqYWjPY",
-      "keywords": [
-        "podcast",
-        "mic",
-        "mikrofon",
-        "rekam",
-        "kreator",
-        "konten",
-        "faceless",
-        "editing",
-        "video"
-      ],
-      "is_campaign": false,
-      "trend_score": 30.5,
-      "demand_matches": 6,
+      "demand_matches": 15,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-01 07:19 WIB",
-    "last_refreshed_iso": "2026-12-01T07:19:48+07:00",
+    "last_refreshed_wib": "2026-12-02 01:20 WIB",
+    "last_refreshed_iso": "2026-12-02T01:20:26+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "lapak asik",
-      "kurs dollar",
-      "resesi",
-      "dollar to rupiah",
-      "kode redeem fc mobile",
-      "dollar ke rupiah",
-      "moto3",
-      "piala dfb"
+      "swiss vs austria",
+      "banjir di kabupaten cilacap",
+      "antequera vs levante",
+      "kendari",
+      "michael caine",
+      "ukraina vs inggris",
+      "piala knvb",
+      "vfb vs dresden"
     ],
     "expiring_soon": [],
     "detected_gaps": [
