@@ -118,7 +118,7 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 62.5,
+      "trend_score": 42.5,
       "demand_matches": 19,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-11-30 19:19 WIB",
-    "last_refreshed_iso": "2026-11-30T19:19:27+07:00",
+    "last_refreshed_wib": "2026-12-01 07:19 WIB",
+    "last_refreshed_iso": "2026-12-01T07:19:48+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "cpns kemendikdasmen",
-      "marselino ferdinan",
-      "benjamin netanyahu",
-      "peristiwa",
-      "bmkg",
-      "juara race motogp valencia",
-      "rcd espanyol",
-      "norse atlantic airways"
+      "lapak asik",
+      "kurs dollar",
+      "resesi",
+      "dollar to rupiah",
+      "kode redeem fc mobile",
+      "dollar ke rupiah",
+      "moto3",
+      "piala dfb"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -278,6 +278,6 @@
       "PHOENIX PHONE — Aksesoris HP & Fast Charging",
       "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
-    "last_catalog_alert_date": "2026-11-30"
+    "last_catalog_alert_date": "2026-12-01"
   }
 }
