@@ -90,6 +90,34 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
+      "id": "kopi_olahraga",
+      "category": "Kopi & Olahraga",
+      "icon": "☕",
+      "accent": "#fb7185",
+      "price": "Rp 96.630",
+      "sold": "10RB+ Terjual",
+      "badge": "Komisi XTRA 18.15%",
+      "commission": "18.15% (Komisi XTRA)",
+      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
+      "url": "https://s.shopee.co.id/70Lv4oFXm2",
+      "keywords": [
+        "kopi",
+        "ngopi",
+        "lari",
+        "olahraga",
+        "minum",
+        "kafein",
+        "gym",
+        "fitness",
+        "trail"
+      ],
+      "is_campaign": false,
+      "trend_score": 44.08,
+      "demand_matches": 14,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
       "id": "laptop_ai",
       "category": "AI & Laptop",
       "icon": "💻",
@@ -118,36 +146,8 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 62.5,
+      "trend_score": 42.5,
       "demand_matches": 16,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "kopi_olahraga",
-      "category": "Kopi & Olahraga",
-      "icon": "☕",
-      "accent": "#fb7185",
-      "price": "Rp 96.630",
-      "sold": "10RB+ Terjual",
-      "badge": "Komisi XTRA 18.15%",
-      "commission": "18.15% (Komisi XTRA)",
-      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
-      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
-      "url": "https://s.shopee.co.id/70Lv4oFXm2",
-      "keywords": [
-        "kopi",
-        "ngopi",
-        "lari",
-        "olahraga",
-        "minum",
-        "kafein",
-        "gym",
-        "fitness",
-        "trail"
-      ],
-      "is_campaign": false,
-      "trend_score": 44.08,
-      "demand_matches": 14,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-05 20:12 WIB",
-    "last_refreshed_iso": "2026-12-05T20:12:36+07:00",
+    "last_refreshed_wib": "2026-12-06 02:12 WIB",
+    "last_refreshed_iso": "2026-12-06T02:12:36+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "cska",
-      "prediksi harga emas",
-      "nürnberg vs bochum",
-      "karlsruher vs holstein kiel",
-      "psim",
-      "moisés caicedo",
-      "bristol city vs swansea",
-      "emiliano martínez"
+      "az vs psv",
+      "jkt",
+      "dewi",
+      "sparta rotterdam vs nec",
+      "alessio zerbin",
+      "frosinone",
+      "tobey maguire",
+      "brentford vs manchester city"
     ],
     "expiring_soon": [],
     "detected_gaps": [
