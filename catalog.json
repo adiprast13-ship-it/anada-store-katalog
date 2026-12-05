@@ -4,6 +4,26 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
+      "title": "DI SANA TUH ADA 1.000 STARTUP PITCHING #Shorts",
+      "video_id": "0u7cibjcoGM",
+      "url": "https://youtube.com/shorts/0u7cibjcoGM"
+    },
+    {
+      "title": "YOUTUBE PODCAST (BAGIAN 1) #Shorts",
+      "video_id": "_xHexgckyLE",
+      "url": "https://youtube.com/shorts/_xHexgckyLE"
+    },
+    {
+      "title": "DI SALAH SATU INTERVIEW-NYA ELON MUSK DENGAN #Shorts",
+      "video_id": "ojT9Mo5SAjw",
+      "url": "https://youtube.com/shorts/ojT9Mo5SAjw"
+    },
+    {
+      "title": "Awan 500 Ton Tak Jatuh ke Tanah #Shorts",
+      "video_id": "4itaarOmdLk",
+      "url": "https://youtube.com/shorts/4itaarOmdLk"
+    },
+    {
       "title": "HARGA 100. SUPPLY AND DEMAND KAN. HEEH #Shorts",
       "video_id": "ruwTaKa_9bo",
       "url": "https://youtube.com/shorts/ruwTaKa_9bo"
@@ -12,26 +32,6 @@
       "title": "Kenapa Cegukan & Cara Stop 10 Detik #Shorts",
       "video_id": "oUtDkHyagbA",
       "url": "https://youtube.com/shorts/oUtDkHyagbA"
-    },
-    {
-      "title": "Reff Never Gonna Give You Up 4K: Kena Rickroll L #Shorts",
-      "video_id": "pgMk6Q0xdxM",
-      "url": "https://youtube.com/shorts/pgMk6Q0xdxM"
-    },
-    {
-      "title": "HAL PALING MAHAL YANG LU BISA BERIKAN #Shorts",
-      "video_id": "pylzvxNBQug",
-      "url": "https://youtube.com/shorts/pylzvxNBQug"
-    },
-    {
-      "title": "GUA BARU KEBUKA MATANYA, GILA NIH AI #Shorts",
-      "video_id": "VLe3_LqcXD0",
-      "url": "https://youtube.com/shorts/VLe3_LqcXD0"
-    },
-    {
-      "title": "ORANG ADA TAKDIRNYA, ADA BAKATNYA, ADA APA #Shorts",
-      "video_id": "AtqQB272ih4",
-      "url": "https://youtube.com/shorts/AtqQB272ih4"
     }
   ],
   "products": [
@@ -90,34 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "kopi_olahraga",
-      "category": "Kopi & Olahraga",
-      "icon": "☕",
-      "accent": "#fb7185",
-      "price": "Rp 96.630",
-      "sold": "10RB+ Terjual",
-      "badge": "Komisi XTRA 18.15%",
-      "commission": "18.15% (Komisi XTRA)",
-      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
-      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
-      "url": "https://s.shopee.co.id/70Lv4oFXm2",
-      "keywords": [
-        "kopi",
-        "ngopi",
-        "lari",
-        "olahraga",
-        "minum",
-        "kafein",
-        "gym",
-        "fitness",
-        "trail"
-      ],
-      "is_campaign": false,
-      "trend_score": 44.08,
-      "demand_matches": 14,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "laptop_ai",
       "category": "AI & Laptop",
       "icon": "💻",
@@ -146,8 +118,64 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
-      "demand_matches": 19,
+      "trend_score": 62.5,
+      "demand_matches": 16,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "kopi_olahraga",
+      "category": "Kopi & Olahraga",
+      "icon": "☕",
+      "accent": "#fb7185",
+      "price": "Rp 96.630",
+      "sold": "10RB+ Terjual",
+      "badge": "Komisi XTRA 18.15%",
+      "commission": "18.15% (Komisi XTRA)",
+      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
+      "url": "https://s.shopee.co.id/70Lv4oFXm2",
+      "keywords": [
+        "kopi",
+        "ngopi",
+        "lari",
+        "olahraga",
+        "minum",
+        "kafein",
+        "gym",
+        "fitness",
+        "trail"
+      ],
+      "is_campaign": false,
+      "trend_score": 44.08,
+      "demand_matches": 14,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "podcast_konten",
+      "category": "Podcast & Konten",
+      "icon": "🎙️",
+      "accent": "#a78bfa",
+      "price": "Rp 79.900",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Kreator • 13%",
+      "commission": "13%",
+      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
+      "url": "https://s.shopee.co.id/AAIwqYWjPY",
+      "keywords": [
+        "podcast",
+        "mic",
+        "mikrofon",
+        "rekam",
+        "kreator",
+        "konten",
+        "faceless",
+        "editing",
+        "video"
+      ],
+      "is_campaign": false,
+      "trend_score": 41.5,
+      "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -182,35 +210,7 @@
       ],
       "is_campaign": false,
       "trend_score": 38.5,
-      "demand_matches": 15,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "podcast_konten",
-      "category": "Podcast & Konten",
-      "icon": "🎙️",
-      "accent": "#a78bfa",
-      "price": "Rp 79.900",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Kreator • 13%",
-      "commission": "13%",
-      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
-      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
-      "url": "https://s.shopee.co.id/AAIwqYWjPY",
-      "keywords": [
-        "podcast",
-        "mic",
-        "mikrofon",
-        "rekam",
-        "kreator",
-        "konten",
-        "faceless",
-        "editing",
-        "video"
-      ],
-      "is_campaign": false,
-      "trend_score": 30.5,
-      "demand_matches": 6,
+      "demand_matches": 23,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -241,14 +241,14 @@
         "mahal"
       ],
       "is_campaign": false,
-      "trend_score": 29.0,
-      "demand_matches": 6,
+      "trend_score": 25.0,
+      "demand_matches": 5,
       "updated_at": "2026-11-23T14:40:46+07:00"
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-05 07:22 WIB",
-    "last_refreshed_iso": "2026-12-05T07:22:03+07:00",
+    "last_refreshed_wib": "2026-12-05 20:12 WIB",
+    "last_refreshed_iso": "2026-12-05T20:12:36+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "hawks vs 76ers",
-      "bitcoin price",
-      "ut",
-      "toulouse fc vs psg",
-      "harga btc",
-      "btc to usd",
-      "karim adeyemi",
-      "ferran torres"
+      "cska",
+      "prediksi harga emas",
+      "nürnberg vs bochum",
+      "karlsruher vs holstein kiel",
+      "psim",
+      "moisés caicedo",
+      "bristol city vs swansea",
+      "emiliano martínez"
     ],
     "expiring_soon": [],
     "detected_gaps": [
