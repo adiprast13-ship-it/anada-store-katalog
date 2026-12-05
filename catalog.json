@@ -90,38 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "bisnis_umkm",
-      "category": "Bisnis & UMKM",
-      "icon": "📈",
-      "accent": "#fbbf24",
-      "price": "Rp 72.250",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Finansial • 10%",
-      "commission": "10%",
-      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
-      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
-      "url": "https://s.shopee.co.id/8fU93pxHyo",
-      "keywords": [
-        "bisnis",
-        "umkm",
-        "uang",
-        "keuangan",
-        "finansial",
-        "investasi",
-        "marketing",
-        "jualan",
-        "cuan",
-        "usaha",
-        "ekonomi",
-        "gaji",
-        "mahal"
-      ],
-      "is_campaign": false,
-      "trend_score": 49.0,
-      "demand_matches": 6,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "kopi_olahraga",
       "category": "Kopi & Olahraga",
       "icon": "☕",
@@ -244,11 +212,43 @@
       "trend_score": 30.5,
       "demand_matches": 6,
       "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "bisnis_umkm",
+      "category": "Bisnis & UMKM",
+      "icon": "📈",
+      "accent": "#fbbf24",
+      "price": "Rp 72.250",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Finansial • 10%",
+      "commission": "10%",
+      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
+      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
+      "url": "https://s.shopee.co.id/8fU93pxHyo",
+      "keywords": [
+        "bisnis",
+        "umkm",
+        "uang",
+        "keuangan",
+        "finansial",
+        "investasi",
+        "marketing",
+        "jualan",
+        "cuan",
+        "usaha",
+        "ekonomi",
+        "gaji",
+        "mahal"
+      ],
+      "is_campaign": false,
+      "trend_score": 29.0,
+      "demand_matches": 6,
+      "updated_at": "2026-11-23T14:40:46+07:00"
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-05 01:22 WIB",
-    "last_refreshed_iso": "2026-12-05T01:22:00+07:00",
+    "last_refreshed_wib": "2026-12-05 07:22 WIB",
+    "last_refreshed_iso": "2026-12-05T07:22:03+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "molde",
-      "tijjani reijnders",
-      "al nasr",
-      "viking vs",
-      "arminia bielefeld",
-      "galatasaray",
-      "carlos tevez",
-      "jensen huang alice huang"
+      "hawks vs 76ers",
+      "bitcoin price",
+      "ut",
+      "toulouse fc vs psg",
+      "harga btc",
+      "btc to usd",
+      "karim adeyemi",
+      "ferran torres"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -278,6 +278,6 @@
       "PHOENIX PHONE — Aksesoris HP & Fast Charging",
       "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
-    "last_catalog_alert_date": "2026-12-04"
+    "last_catalog_alert_date": "2026-12-05"
   }
 }
