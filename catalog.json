@@ -4,34 +4,34 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
-      "title": "DI SANA TUH ADA 1.000 STARTUP PITCHING #Shorts",
-      "video_id": "0u7cibjcoGM",
-      "url": "https://youtube.com/shorts/0u7cibjcoGM"
+      "title": "GITU KAN JADI YANG MAKSUDNYA DALAM KONTEKS #Shorts",
+      "video_id": "RkTzhksDQN8",
+      "url": "https://youtube.com/shorts/RkTzhksDQN8"
     },
     {
-      "title": "YOUTUBE PODCAST (BAGIAN 1) #Shorts",
-      "video_id": "_xHexgckyLE",
-      "url": "https://youtube.com/shorts/_xHexgckyLE"
+      "title": "KITA ANGGAP BENAR INI EH UNTUK KITA #Shorts",
+      "video_id": "zbLGPPJY0to",
+      "url": "https://youtube.com/shorts/zbLGPPJY0to"
     },
     {
-      "title": "DI SALAH SATU INTERVIEW-NYA ELON MUSK DENGAN #Shorts",
-      "video_id": "ojT9Mo5SAjw",
-      "url": "https://youtube.com/shorts/ojT9Mo5SAjw"
+      "title": "KITA PUNYA PERASAAN BAHWA INI YANG BENAR #Shorts",
+      "video_id": "6L_vIQdJvyY",
+      "url": "https://youtube.com/shorts/6L_vIQdJvyY"
     },
     {
-      "title": "Awan 500 Ton Tak Jatuh ke Tanah #Shorts",
-      "video_id": "4itaarOmdLk",
-      "url": "https://youtube.com/shorts/4itaarOmdLk"
+      "title": "GINI. KENAPA SEGALA MACAM BISA NGERTI. TAPI #Shorts",
+      "video_id": "18wzRuIvwlU",
+      "url": "https://youtube.com/shorts/18wzRuIvwlU"
     },
     {
-      "title": "HARGA 100. SUPPLY AND DEMAND KAN. HEEH #Shorts",
-      "video_id": "ruwTaKa_9bo",
-      "url": "https://youtube.com/shorts/ruwTaKa_9bo"
+      "title": "ENGGAK SUKA ITU YA IYALAH GAMPANG BUAT #Shorts",
+      "video_id": "8plCGEqXIzM",
+      "url": "https://youtube.com/shorts/8plCGEqXIzM"
     },
     {
-      "title": "Kenapa Cegukan & Cara Stop 10 Detik #Shorts",
-      "video_id": "oUtDkHyagbA",
-      "url": "https://youtube.com/shorts/oUtDkHyagbA"
+      "title": "Kenapa Minum Kopi Bikin Ngantuk? #Shorts",
+      "video_id": "Z2qyEx-gumg",
+      "url": "https://youtube.com/shorts/Z2qyEx-gumg"
     }
   ],
   "products": [
@@ -90,34 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "kopi_olahraga",
-      "category": "Kopi & Olahraga",
-      "icon": "☕",
-      "accent": "#fb7185",
-      "price": "Rp 96.630",
-      "sold": "10RB+ Terjual",
-      "badge": "Komisi XTRA 18.15%",
-      "commission": "18.15% (Komisi XTRA)",
-      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
-      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
-      "url": "https://s.shopee.co.id/70Lv4oFXm2",
-      "keywords": [
-        "kopi",
-        "ngopi",
-        "lari",
-        "olahraga",
-        "minum",
-        "kafein",
-        "gym",
-        "fitness",
-        "trail"
-      ],
-      "is_campaign": false,
-      "trend_score": 44.08,
-      "demand_matches": 14,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "laptop_ai",
       "category": "AI & Laptop",
       "icon": "💻",
@@ -146,7 +118,7 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
+      "trend_score": 62.5,
       "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -174,8 +146,36 @@
         "video"
       ],
       "is_campaign": false,
-      "trend_score": 41.5,
+      "trend_score": 61.5,
       "demand_matches": 16,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "kopi_olahraga",
+      "category": "Kopi & Olahraga",
+      "icon": "☕",
+      "accent": "#fb7185",
+      "price": "Rp 96.630",
+      "sold": "10RB+ Terjual",
+      "badge": "Komisi XTRA 18.15%",
+      "commission": "18.15% (Komisi XTRA)",
+      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
+      "url": "https://s.shopee.co.id/70Lv4oFXm2",
+      "keywords": [
+        "kopi",
+        "ngopi",
+        "lari",
+        "olahraga",
+        "minum",
+        "kafein",
+        "gym",
+        "fitness",
+        "trail"
+      ],
+      "is_campaign": false,
+      "trend_score": 44.08,
+      "demand_matches": 14,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-06 02:12 WIB",
-    "last_refreshed_iso": "2026-12-06T02:12:36+07:00",
+    "last_refreshed_wib": "2026-12-06 20:12 WIB",
+    "last_refreshed_iso": "2026-12-06T20:12:56+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -257,14 +257,14 @@
       }
     ],
     "trend_signals": [
-      "az vs psv",
-      "jkt",
-      "dewi",
-      "sparta rotterdam vs nec",
-      "alessio zerbin",
-      "frosinone",
-      "tobey maguire",
-      "brentford vs manchester city"
+      "go ahead eagles vs twente",
+      "beşiktaş vs samsunspor",
+      "bernardo tavares",
+      "guncangan berpusat di dekat bangkalan ini dipastikan tidak memicu tsunami atau kerusakan",
+      "ajax vs utrecht",
+      "psps pekanbaru",
+      "persela",
+      "ratchaburi vs uthai thani"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -278,6 +278,6 @@
       "PHOENIX PHONE — Aksesoris HP & Fast Charging",
       "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
-    "last_catalog_alert_date": "2026-12-05"
+    "last_catalog_alert_date": "2026-12-06"
   }
 }
