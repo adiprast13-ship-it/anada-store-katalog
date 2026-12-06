@@ -36,6 +36,32 @@
   ],
   "products": [
     {
+      "id": "campaign_mihyaz_books",
+      "category": "Campaign & Promo",
+      "icon": "📚",
+      "accent": "#d7ff3f",
+      "price": "Promo Buku",
+      "sold": "Komisi XTRA",
+      "badge": "Komisi XTRA s.d. 80%",
+      "commission": "s.d. 80% (Komisi XTRA)",
+      "name": "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
+      "description": "Koleksi buku sejarah, filsafat, pemikiran Islam, dan wawasan sosial-politik Indonesia dengan penawaran Komisi XTRA.",
+      "url": "https://s.shopee.co.id/2La5X6g1Fo",
+      "keywords": [
+        "sejarah",
+        "filsafat",
+        "islam",
+        "pemikiran",
+        "ketuhanan",
+        "politik",
+        "buku"
+      ],
+      "is_campaign": true,
+      "trend_score": 88.0,
+      "demand_matches": 2,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
       "id": "campaign_phoenix_gadget",
       "category": "Campaign & Promo",
       "icon": "⚡",
@@ -57,32 +83,6 @@
         "powerbank",
         "gadget",
         "laptop"
-      ],
-      "is_campaign": true,
-      "trend_score": 84.0,
-      "demand_matches": 1,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "campaign_mihyaz_books",
-      "category": "Campaign & Promo",
-      "icon": "📚",
-      "accent": "#d7ff3f",
-      "price": "Promo Buku",
-      "sold": "Komisi XTRA",
-      "badge": "Komisi XTRA s.d. 80%",
-      "commission": "s.d. 80% (Komisi XTRA)",
-      "name": "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
-      "description": "Koleksi buku sejarah, filsafat, pemikiran Islam, dan wawasan sosial-politik Indonesia dengan penawaran Komisi XTRA.",
-      "url": "https://s.shopee.co.id/2La5X6g1Fo",
-      "keywords": [
-        "sejarah",
-        "filsafat",
-        "islam",
-        "pemikiran",
-        "ketuhanan",
-        "politik",
-        "buku"
       ],
       "is_campaign": true,
       "trend_score": 84.0,
@@ -123,34 +123,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "podcast_konten",
-      "category": "Podcast & Konten",
-      "icon": "🎙️",
-      "accent": "#a78bfa",
-      "price": "Rp 79.900",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Kreator • 13%",
-      "commission": "13%",
-      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
-      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
-      "url": "https://s.shopee.co.id/AAIwqYWjPY",
-      "keywords": [
-        "podcast",
-        "mic",
-        "mikrofon",
-        "rekam",
-        "kreator",
-        "konten",
-        "faceless",
-        "editing",
-        "video"
-      ],
-      "is_campaign": false,
-      "trend_score": 61.5,
-      "demand_matches": 16,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "kopi_olahraga",
       "category": "Kopi & Olahraga",
       "icon": "☕",
@@ -176,6 +148,34 @@
       "is_campaign": false,
       "trend_score": 44.08,
       "demand_matches": 14,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "podcast_konten",
+      "category": "Podcast & Konten",
+      "icon": "🎙️",
+      "accent": "#a78bfa",
+      "price": "Rp 79.900",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Kreator • 13%",
+      "commission": "13%",
+      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
+      "url": "https://s.shopee.co.id/AAIwqYWjPY",
+      "keywords": [
+        "podcast",
+        "mic",
+        "mikrofon",
+        "rekam",
+        "kreator",
+        "konten",
+        "faceless",
+        "editing",
+        "video"
+      ],
+      "is_campaign": false,
+      "trend_score": 41.5,
+      "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -247,24 +247,29 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-06 20:12 WIB",
-    "last_refreshed_iso": "2026-12-06T20:12:56+07:00",
+    "last_refreshed_wib": "2026-12-07 02:12 WIB",
+    "last_refreshed_iso": "2026-12-07T02:12:57+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
         "tag": "hujan_voucher_desember",
         "end_date": "2026-12-15"
+      },
+      {
+        "name": "Shopee 12.12 Mega Campaign",
+        "tag": "twin_12_12",
+        "end_date": "2026-12-13"
       }
     ],
     "trend_signals": [
-      "go ahead eagles vs twente",
-      "beşiktaş vs samsunspor",
-      "bernardo tavares",
-      "guncangan berpusat di dekat bangkalan ini dipastikan tidak memicu tsunami atau kerusakan",
-      "ajax vs utrecht",
-      "psps pekanbaru",
-      "persela",
-      "ratchaburi vs uthai thani"
+      "cek bsu kemnaker",
+      "tottenham vs arsenal f.c. standings",
+      "nick woltemade",
+      "max dowman",
+      "omar marmoush",
+      "paok",
+      "dominic solanke",
+      "kylian mbappé"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -275,8 +280,8 @@
     "total_active": 7,
     "total_archived": 2,
     "active_campaigns": [
-      "PHOENIX PHONE — Aksesoris HP & Fast Charging",
-      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
+      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
+      "PHOENIX PHONE — Aksesoris HP & Fast Charging"
     ],
     "last_catalog_alert_date": "2026-12-06"
   }
