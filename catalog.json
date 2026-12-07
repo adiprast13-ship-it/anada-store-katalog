@@ -4,6 +4,11 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
+      "title": "Bahaya Logika Mistika: 'Pokoknya Enggak Boleh!' #Shorts",
+      "video_id": "YnzBSYItj7s",
+      "url": "https://youtube.com/shorts/YnzBSYItj7s"
+    },
+    {
       "title": "GITU KAN JADI YANG MAKSUDNYA DALAM KONTEKS #Shorts",
       "video_id": "RkTzhksDQN8",
       "url": "https://youtube.com/shorts/RkTzhksDQN8"
@@ -27,11 +32,6 @@
       "title": "ENGGAK SUKA ITU YA IYALAH GAMPANG BUAT #Shorts",
       "video_id": "8plCGEqXIzM",
       "url": "https://youtube.com/shorts/8plCGEqXIzM"
-    },
-    {
-      "title": "Kenapa Minum Kopi Bikin Ngantuk? #Shorts",
-      "video_id": "Z2qyEx-gumg",
-      "url": "https://youtube.com/shorts/Z2qyEx-gumg"
     }
   ],
   "products": [
@@ -90,30 +90,35 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "podcast_konten",
-      "category": "Podcast & Konten",
-      "icon": "🎙️",
-      "accent": "#a78bfa",
-      "price": "Rp 79.900",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Kreator • 13%",
-      "commission": "13%",
-      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
-      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
-      "url": "https://s.shopee.co.id/AAIwqYWjPY",
+      "id": "laptop_ai",
+      "category": "AI & Laptop",
+      "icon": "💻",
+      "accent": "#38bdf8",
+      "price": "Shopee Mall",
+      "sold": "3RB+ Terjual",
+      "badge": "Shopee Mall • Komisi 15%",
+      "commission": "15%",
+      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
+      "url": "https://s.shopee.co.id/Lp18HPn98",
       "keywords": [
-        "podcast",
-        "mic",
-        "mikrofon",
-        "rekam",
-        "kreator",
-        "konten",
-        "faceless",
-        "editing",
-        "video"
+        "ai",
+        "laptop",
+        "coding",
+        "koding",
+        "python",
+        "otomasi",
+        "script",
+        "programmer",
+        "developer",
+        "software",
+        "open",
+        "source",
+        "prompt",
+        "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 61.5,
+      "trend_score": 62.5,
       "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -146,35 +151,30 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "laptop_ai",
-      "category": "AI & Laptop",
-      "icon": "💻",
-      "accent": "#38bdf8",
-      "price": "Shopee Mall",
-      "sold": "3RB+ Terjual",
-      "badge": "Shopee Mall • Komisi 15%",
-      "commission": "15%",
-      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
-      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
-      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "id": "podcast_konten",
+      "category": "Podcast & Konten",
+      "icon": "🎙️",
+      "accent": "#a78bfa",
+      "price": "Rp 79.900",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Kreator • 13%",
+      "commission": "13%",
+      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
+      "url": "https://s.shopee.co.id/AAIwqYWjPY",
       "keywords": [
-        "ai",
-        "laptop",
-        "coding",
-        "koding",
-        "python",
-        "otomasi",
-        "script",
-        "programmer",
-        "developer",
-        "software",
-        "open",
-        "source",
-        "prompt",
-        "prompting"
+        "podcast",
+        "mic",
+        "mikrofon",
+        "rekam",
+        "kreator",
+        "konten",
+        "faceless",
+        "editing",
+        "video"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
+      "trend_score": 41.5,
       "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-07 08:13 WIB",
-    "last_refreshed_iso": "2026-12-07T08:13:13+07:00",
+    "last_refreshed_wib": "2026-12-07 14:13 WIB",
+    "last_refreshed_iso": "2026-12-07T14:13:17+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -262,14 +262,14 @@
       }
     ],
     "trend_signals": [
-      "rosario central vs boca juniors",
-      "timberwolves vs clippers",
-      "klasemen girona fc vs real valladolid",
-      "river plate vs independiente",
-      "whitecaps vs sj earthquakes",
-      "bmkg juanda",
-      "klasemen charlotte fc vs fc cincinnati",
-      "cavaliers vs magic"
+      "jovial",
+      "dewi",
+      "mahkamah agung republik indonesia",
+      "kapal perang",
+      "rupiah indonesia",
+      "gadi eizenkot",
+      "pekerja",
+      "indodax"
     ],
     "expiring_soon": [],
     "detected_gaps": [
