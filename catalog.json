@@ -90,35 +90,30 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "laptop_ai",
-      "category": "AI & Laptop",
-      "icon": "💻",
-      "accent": "#38bdf8",
-      "price": "Shopee Mall",
-      "sold": "3RB+ Terjual",
-      "badge": "Shopee Mall • Komisi 15%",
-      "commission": "15%",
-      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
-      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
-      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "id": "podcast_konten",
+      "category": "Podcast & Konten",
+      "icon": "🎙️",
+      "accent": "#a78bfa",
+      "price": "Rp 79.900",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Kreator • 13%",
+      "commission": "13%",
+      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
+      "url": "https://s.shopee.co.id/AAIwqYWjPY",
       "keywords": [
-        "ai",
-        "laptop",
-        "coding",
-        "koding",
-        "python",
-        "otomasi",
-        "script",
-        "programmer",
-        "developer",
-        "software",
-        "open",
-        "source",
-        "prompt",
-        "prompting"
+        "podcast",
+        "mic",
+        "mikrofon",
+        "rekam",
+        "kreator",
+        "konten",
+        "faceless",
+        "editing",
+        "video"
       ],
       "is_campaign": false,
-      "trend_score": 62.5,
+      "trend_score": 61.5,
       "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -151,30 +146,35 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "podcast_konten",
-      "category": "Podcast & Konten",
-      "icon": "🎙️",
-      "accent": "#a78bfa",
-      "price": "Rp 79.900",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Kreator • 13%",
-      "commission": "13%",
-      "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
-      "description": "Mikrofon wireless plug & play (Type-C & iOS) lengkap dengan charging case untuk rekaman podcast, YouTube Shorts, dan video produk.",
-      "url": "https://s.shopee.co.id/AAIwqYWjPY",
+      "id": "laptop_ai",
+      "category": "AI & Laptop",
+      "icon": "💻",
+      "accent": "#38bdf8",
+      "price": "Shopee Mall",
+      "sold": "3RB+ Terjual",
+      "badge": "Shopee Mall • Komisi 15%",
+      "commission": "15%",
+      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
+      "url": "https://s.shopee.co.id/Lp18HPn98",
       "keywords": [
-        "podcast",
-        "mic",
-        "mikrofon",
-        "rekam",
-        "kreator",
-        "konten",
-        "faceless",
-        "editing",
-        "video"
+        "ai",
+        "laptop",
+        "coding",
+        "koding",
+        "python",
+        "otomasi",
+        "script",
+        "programmer",
+        "developer",
+        "software",
+        "open",
+        "source",
+        "prompt",
+        "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 41.5,
+      "trend_score": 42.5,
       "demand_matches": 16,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-07 02:12 WIB",
-    "last_refreshed_iso": "2026-12-07T02:12:57+07:00",
+    "last_refreshed_wib": "2026-12-07 08:13 WIB",
+    "last_refreshed_iso": "2026-12-07T08:13:13+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -262,14 +262,14 @@
       }
     ],
     "trend_signals": [
-      "cek bsu kemnaker",
-      "tottenham vs arsenal f.c. standings",
-      "nick woltemade",
-      "max dowman",
-      "omar marmoush",
-      "paok",
-      "dominic solanke",
-      "kylian mbappé"
+      "rosario central vs boca juniors",
+      "timberwolves vs clippers",
+      "klasemen girona fc vs real valladolid",
+      "river plate vs independiente",
+      "whitecaps vs sj earthquakes",
+      "bmkg juanda",
+      "klasemen charlotte fc vs fc cincinnati",
+      "cavaliers vs magic"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -283,6 +283,6 @@
       "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
       "PHOENIX PHONE — Aksesoris HP & Fast Charging"
     ],
-    "last_catalog_alert_date": "2026-12-06"
+    "last_catalog_alert_date": "2026-12-07"
   }
 }
