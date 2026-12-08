@@ -90,66 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "bisnis_umkm",
-      "category": "Bisnis & UMKM",
-      "icon": "📈",
-      "accent": "#fbbf24",
-      "price": "Rp 72.250",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Finansial • 10%",
-      "commission": "10%",
-      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
-      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
-      "url": "https://s.shopee.co.id/8fU93pxHyo",
-      "keywords": [
-        "bisnis",
-        "umkm",
-        "uang",
-        "keuangan",
-        "finansial",
-        "investasi",
-        "marketing",
-        "jualan",
-        "cuan",
-        "usaha",
-        "ekonomi",
-        "gaji",
-        "mahal"
-      ],
-      "is_campaign": false,
-      "trend_score": 45.0,
-      "demand_matches": 5,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "kopi_olahraga",
-      "category": "Kopi & Olahraga",
-      "icon": "☕",
-      "accent": "#fb7185",
-      "price": "Rp 96.630",
-      "sold": "10RB+ Terjual",
-      "badge": "Komisi XTRA 18.15%",
-      "commission": "18.15% (Komisi XTRA)",
-      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
-      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
-      "url": "https://s.shopee.co.id/70Lv4oFXm2",
-      "keywords": [
-        "kopi",
-        "ngopi",
-        "lari",
-        "olahraga",
-        "minum",
-        "kafein",
-        "gym",
-        "fitness",
-        "trail"
-      ],
-      "is_campaign": false,
-      "trend_score": 44.08,
-      "demand_matches": 14,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "laptop_ai",
       "category": "AI & Laptop",
       "icon": "💻",
@@ -178,8 +118,36 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 42.5,
+      "trend_score": 62.5,
       "demand_matches": 22,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "kopi_olahraga",
+      "category": "Kopi & Olahraga",
+      "icon": "☕",
+      "accent": "#fb7185",
+      "price": "Rp 96.630",
+      "sold": "10RB+ Terjual",
+      "badge": "Komisi XTRA 18.15%",
+      "commission": "18.15% (Komisi XTRA)",
+      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
+      "url": "https://s.shopee.co.id/70Lv4oFXm2",
+      "keywords": [
+        "kopi",
+        "ngopi",
+        "lari",
+        "olahraga",
+        "minum",
+        "kafein",
+        "gym",
+        "fitness",
+        "trail"
+      ],
+      "is_campaign": false,
+      "trend_score": 44.08,
+      "demand_matches": 14,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -244,11 +212,43 @@
       "trend_score": 38.5,
       "demand_matches": 24,
       "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "bisnis_umkm",
+      "category": "Bisnis & UMKM",
+      "icon": "📈",
+      "accent": "#fbbf24",
+      "price": "Rp 72.250",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Finansial • 10%",
+      "commission": "10%",
+      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
+      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
+      "url": "https://s.shopee.co.id/8fU93pxHyo",
+      "keywords": [
+        "bisnis",
+        "umkm",
+        "uang",
+        "keuangan",
+        "finansial",
+        "investasi",
+        "marketing",
+        "jualan",
+        "cuan",
+        "usaha",
+        "ekonomi",
+        "gaji",
+        "mahal"
+      ],
+      "is_campaign": false,
+      "trend_score": 25.0,
+      "demand_matches": 5,
+      "updated_at": "2026-11-23T14:40:46+07:00"
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-08 14:13 WIB",
-    "last_refreshed_iso": "2026-12-08T14:13:51+07:00",
+    "last_refreshed_wib": "2026-12-08 20:13 WIB",
+    "last_refreshed_iso": "2026-12-08T20:13:58+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -262,14 +262,14 @@
       }
     ],
     "trend_signals": [
-      "brigadir jenderal polisi",
-      "romano mussolini lazio",
-      "jadwal puasa sunnah rajab",
-      "gta6",
-      "otoritas jasa keuangan",
-      "papua nugini",
-      "dividen",
-      "mahfud md"
+      "kota bandung",
+      "city vs barca",
+      "federico bernardeschi",
+      "gagal bayar",
+      "lion city sailors vs persib bandung",
+      "mu vs leipzig",
+      "serie b",
+      "isya hari ini"
     ],
     "expiring_soon": [],
     "detected_gaps": [
