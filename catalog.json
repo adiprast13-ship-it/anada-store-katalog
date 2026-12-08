@@ -4,34 +4,34 @@
   "sub_id": "ukishoten",
   "featured_shorts": [
     {
-      "title": "Lawan Ide Mistika, Bukan Orangnya! Kenapa Harus #Shorts",
-      "video_id": "3RBoYcbVL-Q",
-      "url": "https://youtube.com/shorts/3RBoYcbVL-Q"
+      "title": "1.5 BILLION DOLLAR MODALNYA. TERUS DIA BILANG #Shorts",
+      "video_id": "N9VrjENwBKI",
+      "url": "https://youtube.com/shorts/N9VrjENwBKI"
     },
     {
-      "title": "Akal Tak Menjangkau, Tapi Kok Dibahas Panjang Le #Shorts",
-      "video_id": "M4cyoBfziJY",
-      "url": "https://youtube.com/shorts/M4cyoBfziJY"
+      "title": "CLOUD CODE ITU DICIPTAKAN, ITU AI BUAT #Shorts",
+      "video_id": "1pa7bnVXz28",
+      "url": "https://youtube.com/shorts/1pa7bnVXz28"
     },
     {
-      "title": "Bahaya Logika Mistika: 'Pokoknya Enggak Boleh!' #Shorts",
-      "video_id": "YnzBSYItj7s",
-      "url": "https://youtube.com/shorts/YnzBSYItj7s"
+      "title": "KALAU KETEMU TANTANGAN DIA BERPIKIR, JADI TIDAK #Shorts",
+      "video_id": "qVQK4VMzp3g",
+      "url": "https://youtube.com/shorts/qVQK4VMzp3g"
     },
     {
-      "title": "GITU KAN JADI YANG MAKSUDNYA DALAM KONTEKS #Shorts",
-      "video_id": "RkTzhksDQN8",
-      "url": "https://youtube.com/shorts/RkTzhksDQN8"
+      "title": "DARI KELAS SD UNTUK NULIS KALIMAT APA #Shorts",
+      "video_id": "Cf47Eb3aYkY",
+      "url": "https://youtube.com/shorts/Cf47Eb3aYkY"
     },
     {
-      "title": "KITA ANGGAP BENAR INI EH UNTUK KITA #Shorts",
-      "video_id": "zbLGPPJY0to",
-      "url": "https://youtube.com/shorts/zbLGPPJY0to"
+      "title": "LEBIH LEBIH SURVIVE GITU KAN. DAN MENCEGAH #Shorts",
+      "video_id": "_s1sywvrRuI",
+      "url": "https://youtube.com/shorts/_s1sywvrRuI"
     },
     {
-      "title": "KITA PUNYA PERASAAN BAHWA INI YANG BENAR #Shorts",
-      "video_id": "6L_vIQdJvyY",
-      "url": "https://youtube.com/shorts/6L_vIQdJvyY"
+      "title": "ATAU MENDORONG INI YANG BAGUS NIH BUAT #Shorts",
+      "video_id": "wPuy7olbMBo",
+      "url": "https://youtube.com/shorts/wPuy7olbMBo"
     }
   ],
   "products": [
@@ -90,36 +90,35 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "laptop_ai",
-      "category": "AI & Laptop",
-      "icon": "💻",
-      "accent": "#38bdf8",
-      "price": "Shopee Mall",
-      "sold": "3RB+ Terjual",
-      "badge": "Shopee Mall • Komisi 15%",
-      "commission": "15%",
-      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
-      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
-      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "id": "bisnis_umkm",
+      "category": "Bisnis & UMKM",
+      "icon": "📈",
+      "accent": "#fbbf24",
+      "price": "Rp 72.250",
+      "sold": "10RB+ Terjual",
+      "badge": "Best Seller Finansial • 10%",
+      "commission": "10%",
+      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
+      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
+      "url": "https://s.shopee.co.id/8fU93pxHyo",
       "keywords": [
-        "ai",
-        "laptop",
-        "coding",
-        "koding",
-        "python",
-        "otomasi",
-        "script",
-        "programmer",
-        "developer",
-        "software",
-        "open",
-        "source",
-        "prompt",
-        "prompting"
+        "bisnis",
+        "umkm",
+        "uang",
+        "keuangan",
+        "finansial",
+        "investasi",
+        "marketing",
+        "jualan",
+        "cuan",
+        "usaha",
+        "ekonomi",
+        "gaji",
+        "mahal"
       ],
       "is_campaign": false,
-      "trend_score": 62.5,
-      "demand_matches": 22,
+      "trend_score": 45.0,
+      "demand_matches": 5,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -148,6 +147,39 @@
       "is_campaign": false,
       "trend_score": 44.08,
       "demand_matches": 14,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "laptop_ai",
+      "category": "AI & Laptop",
+      "icon": "💻",
+      "accent": "#38bdf8",
+      "price": "Shopee Mall",
+      "sold": "3RB+ Terjual",
+      "badge": "Shopee Mall • Komisi 15%",
+      "commission": "15%",
+      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
+      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "keywords": [
+        "ai",
+        "laptop",
+        "coding",
+        "koding",
+        "python",
+        "otomasi",
+        "script",
+        "programmer",
+        "developer",
+        "software",
+        "open",
+        "source",
+        "prompt",
+        "prompting"
+      ],
+      "is_campaign": false,
+      "trend_score": 42.5,
+      "demand_matches": 22,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -212,43 +244,11 @@
       "trend_score": 38.5,
       "demand_matches": 24,
       "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "bisnis_umkm",
-      "category": "Bisnis & UMKM",
-      "icon": "📈",
-      "accent": "#fbbf24",
-      "price": "Rp 72.250",
-      "sold": "10RB+ Terjual",
-      "badge": "Best Seller Finansial • 10%",
-      "commission": "10%",
-      "name": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
-      "description": "Pelajaran abadi tentang pola pikir keuangan, bisnis, dan keputusan finansial yang lebih tenang dan terukur.",
-      "url": "https://s.shopee.co.id/8fU93pxHyo",
-      "keywords": [
-        "bisnis",
-        "umkm",
-        "uang",
-        "keuangan",
-        "finansial",
-        "investasi",
-        "marketing",
-        "jualan",
-        "cuan",
-        "usaha",
-        "ekonomi",
-        "gaji",
-        "mahal"
-      ],
-      "is_campaign": false,
-      "trend_score": 25.0,
-      "demand_matches": 5,
-      "updated_at": "2026-11-23T14:40:46+07:00"
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-08 08:13 WIB",
-    "last_refreshed_iso": "2026-12-08T08:13:40+07:00",
+    "last_refreshed_wib": "2026-12-08 14:13 WIB",
+    "last_refreshed_iso": "2026-12-08T14:13:51+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -262,14 +262,14 @@
       }
     ],
     "trend_signals": [
-      "gempa hari ini",
-      "bmkg hari ini",
-      "raptors vs hornets",
-      "susilo bambang yudhoyono",
-      "pelicans vs warriors",
-      "francesco bagnaia",
-      "mnc bank",
-      "madrid vs arsenal"
+      "brigadir jenderal polisi",
+      "romano mussolini lazio",
+      "jadwal puasa sunnah rajab",
+      "gta6",
+      "otoritas jasa keuangan",
+      "papua nugini",
+      "dividen",
+      "mahfud md"
     ],
     "expiring_soon": [],
     "detected_gaps": [
