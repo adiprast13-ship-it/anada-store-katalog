@@ -90,39 +90,6 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "laptop_ai",
-      "category": "AI & Laptop",
-      "icon": "💻",
-      "accent": "#38bdf8",
-      "price": "Shopee Mall",
-      "sold": "3RB+ Terjual",
-      "badge": "Shopee Mall • Komisi 15%",
-      "commission": "15%",
-      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
-      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
-      "url": "https://s.shopee.co.id/Lp18HPn98",
-      "keywords": [
-        "ai",
-        "laptop",
-        "coding",
-        "koding",
-        "python",
-        "otomasi",
-        "script",
-        "programmer",
-        "developer",
-        "software",
-        "open",
-        "source",
-        "prompt",
-        "prompting"
-      ],
-      "is_campaign": false,
-      "trend_score": 62.5,
-      "demand_matches": 22,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
       "id": "bisnis_umkm",
       "category": "Bisnis & UMKM",
       "icon": "📈",
@@ -180,6 +147,39 @@
       "is_campaign": false,
       "trend_score": 44.08,
       "demand_matches": 14,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
+      "id": "laptop_ai",
+      "category": "AI & Laptop",
+      "icon": "💻",
+      "accent": "#38bdf8",
+      "price": "Shopee Mall",
+      "sold": "3RB+ Terjual",
+      "badge": "Shopee Mall • Komisi 15%",
+      "commission": "15%",
+      "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+      "description": "Dudukan laptop & tablet aluminium kokoh dan bisa dilipat — bikin setup kerja, coding, dan produktivitas AI makin ergonomis.",
+      "url": "https://s.shopee.co.id/Lp18HPn98",
+      "keywords": [
+        "ai",
+        "laptop",
+        "coding",
+        "koding",
+        "python",
+        "otomasi",
+        "script",
+        "programmer",
+        "developer",
+        "software",
+        "open",
+        "source",
+        "prompt",
+        "prompting"
+      ],
+      "is_campaign": false,
+      "trend_score": 42.5,
+      "demand_matches": 22,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-09 14:14 WIB",
-    "last_refreshed_iso": "2026-12-09T14:14:18+07:00",
+    "last_refreshed_wib": "2026-12-09 20:14 WIB",
+    "last_refreshed_iso": "2026-12-09T20:14:31+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -262,14 +262,14 @@
       }
     ],
     "trend_signals": [
-      "aceh",
-      "cara cek pip",
-      "suahasil nazara",
-      "sinetron terikat janji",
-      "jacky jie cai liang",
-      "federico bernardeschi",
-      "dylan harper",
-      "uang"
+      "daud yordan",
+      "fomc",
+      "borneo fc",
+      "isya hari ini",
+      "jadwal isya",
+      "keuangan",
+      "bhayangkara fc vs garudayaksa fc",
+      "banjir di kota palangka raya"
     ],
     "expiring_soon": [],
     "detected_gaps": [
