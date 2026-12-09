@@ -36,6 +36,34 @@
   ],
   "products": [
     {
+      "id": "campaign_phoenix_gadget",
+      "category": "Campaign & Promo",
+      "icon": "⚡",
+      "accent": "#38bdf8",
+      "price": "Mulai Rp 1.000",
+      "sold": "Star Seller • 1RB+",
+      "badge": "Komisi XTRA s.d. 80%",
+      "commission": "s.d. 80% (Komisi XTRA)",
+      "name": "PHOENIX PHONE — Aksesoris HP & Fast Charging",
+      "description": "Toko Star Seller pilihan Komisi XTRA: kabel data fast charging, speaker Bluetooth portable, dan aksesoris gadget harian.",
+      "url": "https://s.shopee.co.id/5VX7Iuib9a",
+      "keywords": [
+        "charger",
+        "kabel",
+        "hp",
+        "handphone",
+        "fast charging",
+        "speaker",
+        "powerbank",
+        "gadget",
+        "laptop"
+      ],
+      "is_campaign": true,
+      "trend_score": 104.0,
+      "demand_matches": 1,
+      "updated_at": "2026-11-23T14:40:46+07:00"
+    },
+    {
       "id": "campaign_mihyaz_books",
       "category": "Campaign & Promo",
       "icon": "📚",
@@ -62,31 +90,31 @@
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
-      "id": "campaign_phoenix_gadget",
-      "category": "Campaign & Promo",
-      "icon": "⚡",
-      "accent": "#38bdf8",
-      "price": "Mulai Rp 1.000",
-      "sold": "Star Seller • 1RB+",
-      "badge": "Komisi XTRA s.d. 80%",
-      "commission": "s.d. 80% (Komisi XTRA)",
-      "name": "PHOENIX PHONE — Aksesoris HP & Fast Charging",
-      "description": "Toko Star Seller pilihan Komisi XTRA: kabel data fast charging, speaker Bluetooth portable, dan aksesoris gadget harian.",
-      "url": "https://s.shopee.co.id/5VX7Iuib9a",
+      "id": "kopi_olahraga",
+      "category": "Kopi & Olahraga",
+      "icon": "☕",
+      "accent": "#fb7185",
+      "price": "Rp 96.630",
+      "sold": "10RB+ Terjual",
+      "badge": "Komisi XTRA 18.15%",
+      "commission": "18.15% (Komisi XTRA)",
+      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
+      "url": "https://s.shopee.co.id/70Lv4oFXm2",
       "keywords": [
-        "charger",
-        "kabel",
-        "hp",
-        "handphone",
-        "fast charging",
-        "speaker",
-        "powerbank",
-        "gadget",
-        "laptop"
+        "kopi",
+        "ngopi",
+        "lari",
+        "olahraga",
+        "minum",
+        "kafein",
+        "gym",
+        "fitness",
+        "trail"
       ],
-      "is_campaign": true,
-      "trend_score": 84.0,
-      "demand_matches": 1,
+      "is_campaign": false,
+      "trend_score": 44.08,
+      "demand_matches": 14,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -118,36 +146,8 @@
         "prompting"
       ],
       "is_campaign": false,
-      "trend_score": 62.5,
+      "trend_score": 42.5,
       "demand_matches": 22,
-      "updated_at": "2026-11-23T14:40:46+07:00"
-    },
-    {
-      "id": "kopi_olahraga",
-      "category": "Kopi & Olahraga",
-      "icon": "☕",
-      "accent": "#fb7185",
-      "price": "Rp 96.630",
-      "sold": "10RB+ Terjual",
-      "badge": "Komisi XTRA 18.15%",
-      "commission": "18.15% (Komisi XTRA)",
-      "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
-      "description": "Tumbler baja tahan karat berinsulasi vakum mulut lebar — menjaga kopi hangat atau air dingin lebih lama saat kerja maupun olahraga.",
-      "url": "https://s.shopee.co.id/70Lv4oFXm2",
-      "keywords": [
-        "kopi",
-        "ngopi",
-        "lari",
-        "olahraga",
-        "minum",
-        "kafein",
-        "gym",
-        "fitness",
-        "trail"
-      ],
-      "is_campaign": false,
-      "trend_score": 44.08,
-      "demand_matches": 14,
       "updated_at": "2026-11-23T14:40:46+07:00"
     },
     {
@@ -247,8 +247,8 @@
     }
   ],
   "catalog_meta": {
-    "last_refreshed_wib": "2026-12-08 20:13 WIB",
-    "last_refreshed_iso": "2026-12-08T20:13:58+07:00",
+    "last_refreshed_wib": "2026-12-09 08:14 WIB",
+    "last_refreshed_iso": "2026-12-09T08:14:16+07:00",
     "seasonal_campaigns": [
       {
         "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
@@ -262,14 +262,14 @@
       }
     ],
     "trend_signals": [
-      "kota bandung",
-      "city vs barca",
-      "federico bernardeschi",
-      "gagal bayar",
-      "lion city sailors vs persib bandung",
-      "mu vs leipzig",
-      "serie b",
-      "isya hari ini"
+      "wika salim menikah",
+      "timnas",
+      "al-ahli",
+      "hakordia",
+      "hawks vs celtics",
+      "alianza lima",
+      "real cartagena",
+      "skck online"
     ],
     "expiring_soon": [],
     "detected_gaps": [
@@ -280,9 +280,9 @@
     "total_active": 7,
     "total_archived": 2,
     "active_campaigns": [
-      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
-      "PHOENIX PHONE — Aksesoris HP & Fast Charging"
+      "PHOENIX PHONE — Aksesoris HP & Fast Charging",
+      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran"
     ],
-    "last_catalog_alert_date": "2026-12-08"
+    "last_catalog_alert_date": "2026-12-09"
   }
 }
