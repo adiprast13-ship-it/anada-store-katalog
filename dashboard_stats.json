@@ -1,0 +1,742 @@
+{
+  "ok": true,
+  "timestamp": "2026-12-11 16:29:08 WIB",
+  "iso_timestamp": "2026-12-11T09:29:08Z",
+  "youtube_monetization": {
+    "ok": true,
+    "channel_id": "UCXBg06RdQPe2PqTyTF694Aw",
+    "channel_title": "Anada Store",
+    "channel_handle": "@anadastore",
+    "channel_url": "https://www.youtube.com/@AnadaStore",
+    "fetched_epoch": 1796980610.9809093,
+    "synced_wib": "2026-12-11 16:16 WIB",
+    "subscribers": 4,
+    "total_views": 9680,
+    "total_videos": 73,
+    "uploads_90d": 73,
+    "views_90d": 9680,
+    "total_likes": 156,
+    "total_comments": 1,
+    "avg_views_per_video": 132.6,
+    "watch_hours_365d": null,
+    "watch_hours_note": "Cek di YouTube Studio > Earn (butuh scope Analytics API)",
+    "tier1": {
+      "name": "Tier 1 YPP Awal (Shopping Affiliate, Super Thanks & Membership)",
+      "subscribers": {
+        "current": 4,
+        "target": 500,
+        "pct": 0.8,
+        "remaining": 496,
+        "met": false
+      },
+      "uploads_90d": {
+        "current": 73,
+        "target": 3,
+        "pct": 100.0,
+        "remaining": 0,
+        "met": true
+      },
+      "shorts_views_90d": {
+        "current": 9680,
+        "target": 3000000,
+        "pct": 0.32,
+        "remaining": 2990320,
+        "met": false
+      },
+      "watch_hours_365d": {
+        "current": null,
+        "target": 3000,
+        "pct": 0.0,
+        "status": "NOT_AVAILABLE",
+        "note": "Cek di YouTube Studio > Earn (butuh scope Analytics API)"
+      }
+    },
+    "tier2": {
+      "name": "Tier 2 YPP Penuh (Iklan AdSense & Bagi Hasil Shorts Feed)",
+      "subscribers": {
+        "current": 4,
+        "target": 1000,
+        "pct": 0.4,
+        "remaining": 996,
+        "met": false
+      },
+      "shorts_views_90d": {
+        "current": 9680,
+        "target": 10000000,
+        "pct": 0.1,
+        "remaining": 9990320,
+        "met": false
+      },
+      "watch_hours_365d": {
+        "current": null,
+        "target": 4000,
+        "pct": 0.0,
+        "status": "NOT_AVAILABLE",
+        "note": "Cek di YouTube Studio > Earn (butuh scope Analytics API)"
+      }
+    },
+    "sprint": {
+      "subscribers": {
+        "current": 4,
+        "target": 10,
+        "pct": 40.0,
+        "remaining": 6
+      },
+      "views_90d": {
+        "current": 9680,
+        "target": 10000,
+        "pct": 96.8,
+        "remaining": 320
+      }
+    },
+    "top_videos": [
+      {
+        "video_id": "1dvTmF3by7U",
+        "title": "Keciduk Interpol Karena Rekening Anomali! #Shorts",
+        "views": 1323,
+        "likes": 13,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/1dvTmF3by7U"
+      },
+      {
+        "video_id": "PjmQnDWU8pY",
+        "title": "Panduan Memahami Matematika dan Berpikir Kritis",
+        "views": 1257,
+        "likes": 25,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/PjmQnDWU8pY"
+      },
+      {
+        "video_id": "_xHexgckyLE",
+        "title": "YOUTUBE PODCAST (BAGIAN 1) #Shorts",
+        "views": 1257,
+        "likes": 8,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/_xHexgckyLE"
+      },
+      {
+        "video_id": "Jww55VWLCkQ",
+        "title": "Bedah Otak 100+ Pasien: Fakta Mengejutkan Dokter Saraf #Shorts",
+        "views": 1240,
+        "likes": 5,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/Jww55VWLCkQ"
+      },
+      {
+        "video_id": "2Qc16nsTCDc",
+        "title": "FAKTA YANG JARANG ORANG TAHU | Daud Tony Ramalkan Pulau Jawa Akan Dilanda Tsunami",
+        "views": 1120,
+        "likes": 7,
+        "comments": 0,
+        "url": "https://youtube.com/shorts/2Qc16nsTCDc"
+      }
+    ]
+  },
+  "social_media": {
+    "ok": true,
+    "brand_name": "Anada Store / UKI Shōten",
+    "brand_promise": "Hal-hal menarik yang membuat kita lebih pintar setiap hari.",
+    "auto_clone_active": false,
+    "daily_upload_slots": [
+      "12:00 WIB",
+      "17:00 WIB",
+      "20:30 WIB"
+    ],
+    "daily_touchpoints": 9,
+    "monthly_touchpoints": 270,
+    "total_platforms": 3,
+    "shopping_catalog_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+    "platforms": {
+      "instagram": {
+        "platform": "instagram",
+        "name": "Instagram Reels",
+        "username": "@ukishoten",
+        "display_name": "Anada Store | Sains & AI",
+        "connected": false,
+        "account_id": "1554245014870700",
+        "followers": 0,
+        "target_milestone": 1000,
+        "session_type": "chrome_web_session",
+        "status": "Terhubung via Chrome Web Session",
+        "auto_clone": "Aktif (Reels 9:16)",
+        "bio": "🧠 Hal-hal menarik bikin pintar tiap hari.\n🔬 Sains • Alam • AI Praktis\n✨ Seri edukasi baru tiap hari\n🛒 Belanja & rekomendasi cek link bio 👇",
+        "external_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "profile_url": "https://www.instagram.com/ukishoten/"
+      },
+      "tiktok": {
+        "platform": "tiktok",
+        "name": "TikTok Video",
+        "username": "@ukishoten",
+        "display_name": "Anada Store",
+        "connected": true,
+        "account_id": "7713638621845537793",
+        "followers": 0,
+        "target_milestone": 1000,
+        "session_type": "chrome_web_session",
+        "status": "Terhubung via Chrome Web Session",
+        "auto_clone": "Aktif (TikTok Video 9:16)",
+        "bio": "🧠 Sains, Alam & AI bikin pintar tiap hari! 🛒 Cek katalog belanja👇",
+        "website_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "profile_url": "https://www.tiktok.com/@ukishoten"
+      },
+      "youtube": {
+        "platform": "youtube",
+        "name": "YouTube Shorts",
+        "channel_name": "Anada Store",
+        "connected": true,
+        "subscribers": "4",
+        "target_milestone": 500,
+        "status": "Terhubung (YouTube Data API v3)",
+        "auto_clone": "Master Source",
+        "shopping_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "channel_url": "https://www.youtube.com/@AnadaStore"
+      }
+    },
+    "content_series": [
+      {
+        "title": "Apa yang Terjadi di Dalam Tubuhmu?",
+        "niche": "Sains Biologi & Tubuh Manusia",
+        "sample_topics": [
+          "sendawa",
+          "cegukan",
+          "bersin",
+          "mimpi",
+          "menguap",
+          "siklus fokus otak"
+        ],
+        "editorial_share": "30%"
+      },
+      {
+        "title": "Kenapa Alam Bisa Begitu?",
+        "niche": "Geofisika & Fenomena Alam",
+        "sample_topics": [
+          "awan berton-ton tak jatuh",
+          "hujan & petir",
+          "pelangi ganda",
+          "gempa bumi",
+          "ombak laut"
+        ],
+        "editorial_share": "25%"
+      },
+      {
+        "title": "AI dalam Kehidupan Nyata",
+        "niche": "Teknologi Praktis & Produktivitas",
+        "sample_topics": [
+          "AI untuk belajar & skripsi",
+          "otomasi kerjaan rutin",
+          "bikin video dalam 5 menit",
+          "prompt rahasia"
+        ],
+        "editorial_share": "25%"
+      },
+      {
+        "title": "Kok Bisa, Ya?",
+        "niche": "Misteri Sehari-hari & Sains Kritis",
+        "sample_topics": [
+          "kenapa kopi bikin melek",
+          "kenapa layar HP bikin susah tidur",
+          "kenapa gula bikin ketagihan"
+        ],
+        "editorial_share": "20%"
+      }
+    ]
+  },
+  "system": {
+    "os": "Linux (Apex Core Engine)",
+    "hostname": "Apex-UKI-Core",
+    "battery": {
+      "available": true,
+      "percent": 4,
+      "status": "Discharging",
+      "is_charging": false,
+      "badge": "4% (Discharging)"
+    },
+    "connection": {
+      "status": "Online (Terhubung)",
+      "online": true,
+      "latency_ms": 20.6,
+      "mode": "Remote Public Telemetry (Akses Global)"
+    },
+    "ram": {
+      "total_gb": 7.49,
+      "used_gb": 2.48,
+      "free_gb": 5.01,
+      "percent": 33.1,
+      "swap_total_gb": 2.0,
+      "swap_used_gb": 1.8,
+      "swap_percent": 90.1
+    },
+    "rom": {
+      "total_gb": 233.2,
+      "used_gb": 215.2,
+      "free_gb": 6.0,
+      "percent": 92.3
+    },
+    "temperature": {
+      "cpu_c": 40.0,
+      "status": "Aman (Optimal)",
+      "zones": [
+        {
+          "zone": "thermal_zone2",
+          "type": "SEN2",
+          "temp_c": 30.1
+        },
+        {
+          "zone": "thermal_zone0",
+          "type": "acpitz",
+          "temp_c": 27.8
+        },
+        {
+          "zone": "thermal_zone5",
+          "type": "iwlwifi_1",
+          "temp_c": 37.0
+        },
+        {
+          "zone": "thermal_zone3",
+          "type": "SEN3",
+          "temp_c": 29.1
+        },
+        {
+          "zone": "thermal_zone1",
+          "type": "INT3400 Thermal",
+          "temp_c": 20.0
+        },
+        {
+          "zone": "thermal_zone6",
+          "type": "x86_pkg_temp",
+          "temp_c": 40.0
+        }
+      ]
+    },
+    "cpu": {
+      "cores": 4,
+      "load_1m": 0.04,
+      "load_5m": 0.11,
+      "load_15m": 0.2,
+      "uptime_hours": 282.2
+    },
+    "services": {
+      "uki-backend": "active",
+      "uki-hato": "active",
+      "uki-virtual-office": "active"
+    }
+  },
+  "tasks": {
+    "total": 63,
+    "status_breakdown": {
+      "DONE": 1,
+      "blocked": 27,
+      "done": 31,
+      "failed": 1,
+      "ready_for_review": 3
+    },
+    "completed": 32,
+    "running": 0,
+    "queued": 0,
+    "recent_tasks": [
+      {
+        "id": 117,
+        "agent": "HIKARI",
+        "title": "Coba upload 1 clip dari daftar yang sudah di approve ke youtube",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-12-05T01:04:59+00:00"
+      },
+      {
+        "id": 116,
+        "agent": "KARASU",
+        "title": "Berhasil ter upload dimana? Di youtube tidak ada fi tiktok tidak ada",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-12-02T10:33:15+00:00"
+      },
+      {
+        "id": 115,
+        "agent": "UKI",
+        "title": "sistem kita rusak, cek bagian mana yang tidak belerja dengan baik",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-12-02T03:15:41+00:00"
+      },
+      {
+        "id": 114,
+        "agent": "HIKARI",
+        "title": "Siap, Owner. Persetujuan dicatat. Berikut paket draf produksi untuk 4 video @AnadaStore besok, Selasa 1 Desemb",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-30T04:34:12+00:00"
+      },
+      {
+        "id": 113,
+        "agent": "HIKARI",
+        "title": "ubah aturan, auto approve untuk konten faceless",
+        "priority": "P1",
+        "status": "DONE",
+        "updated_at": "2026-11-29T19:07:26+00:00"
+      },
+      {
+        "id": 112,
+        "agent": "HIKARI",
+        "title": "ubah tugas hana jadi Lead Scriptwriter & Storyboard",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-29T16:26:51+00:00"
+      },
+      {
+        "id": 111,
+        "agent": "UKI",
+        "title": "[KURO] Tidak boleh memotong paksa tepat 46 detik atau menambah filler untuk memenuhi durasi.\n ● Bila clip diawali kat",
+        "priority": "P1",
+        "status": "READY_FOR_REVIEW",
+        "updated_at": "2026-11-29T14:59:51+00:00"
+      },
+      {
+        "id": 110,
+        "agent": "KURO",
+        "title": "● Jika usia >=72 jam dan views <=5: flag investigasi, cek visibilitas, processing, restrictions, shown_in_feed",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-29T14:59:41+00:00"
+      },
+      {
+        "id": 109,
+        "agent": "UKI",
+        "title": "[KURO] Animate stomach gas accumulation.\nAnimate sphincter relaxation.\nAnimate gas release.\nAnimate CTA.\nRender previ",
+        "priority": "P1",
+        "status": "READY_FOR_REVIEW",
+        "updated_at": "2026-11-26T16:09:09+00:00"
+      },
+      {
+        "id": 108,
+        "agent": "UKI",
+        "title": "[KURO] ESOPHAGUS_01 Model kerongkongan dengan deformation rig\nSTOMACH_01 Model lambung dengan tekstur interior\nLES_01",
+        "priority": "P1",
+        "status": "DONE",
+        "updated_at": "2026-11-26T15:59:14+00:00"
+      },
+      {
+        "id": 107,
+        "agent": "UKI",
+        "title": "[HIKARI] Slow orbit.\nExtreme close-up gas bubbles.\nOn-screen text:\nGAS MULAI TERKUMPUL\nSound design:\nSoft bubbling.\nCar",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-26T15:35:45+00:00"
+      },
+      {
+        "id": 106,
+        "agent": "KARASU",
+        "title": "Upload ini sekarang",
+        "priority": "P1",
+        "status": "BLOCKED",
+        "updated_at": "2026-11-25T11:09:55+00:00"
+      }
+    ],
+    "agents": {
+      "uki": 19,
+      "sora": 3,
+      "mikan": 1,
+      "hikari": 13,
+      "karasu": 14,
+      "hana": 1,
+      "shiro": 1,
+      "kuro": 7,
+      "fumi": 4
+    }
+  },
+  "suggestions": {
+    "clipping_recommendations": [
+      {
+        "id": "sched_1",
+        "title": "AKU BUTUH 120 AKU TINGGAL CARI 70 #Shorts",
+        "source": "Antrean Jadwal (2026-12-11 17:30 WIB)",
+        "reason": "aku butuh 120 aku tinggal cari 70 lagi. Gitu. Nah di sini pesan akhirnya adalah running economy itu sebenarnya kenapa menjadi topik yang penting karena seberapa...",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "aku butuh 120 aku tinggal cari 70 lagi. Gitu. Nah di sini pesan akhirnya adalah running economy itu ",
+        "status": "Terjadwal Upload"
+      },
+      {
+        "id": "sched_2",
+        "title": "CEPAT [TERTAWA] GITU. NAH, MEREKA YANG 170-AN #Shorts",
+        "source": "Antrean Jadwal (2026-12-11 19:30 WIB)",
+        "reason": "cepat [tertawa] gitu. Nah, mereka yang 170-an ke atas gitu biasanya mereka senang banget main atau melangkah. Kenapa? Karena as simple ya sepanjang...",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "cepat [tertawa] gitu. Nah, mereka yang 170-an ke atas gitu biasanya mereka senang banget main atau m",
+        "status": "Terjadwal Upload"
+      },
+      {
+        "id": "sched_3",
+        "title": "GITU YA DI GPK GITU PENTING NIH #Shorts",
+        "source": "Antrean Jadwal (2026-12-12 12:00 WIB)",
+        "reason": "gitu ya di GPK gitu penting nih untuk melihat sebenarnya gua berlari ih kaki gua malas juga ya ternyata gitu. Ih ternyata form gua begini juga ya enggak efisien...",
+        "target_product": "Buku Atomic Habits - James Clear (Komisi XTRA)",
+        "product_url": "https://s.shopee.co.id/50aqgnsKIs",
+        "hook": "gitu ya di GPK gitu penting nih untuk melihat sebenarnya gua berlari ih kaki gua malas juga ya terny",
+        "status": "Terjadwal Upload"
+      },
+      {
+        "id": "sched_4",
+        "title": "RUNNING EKONOMI TAHAN-PANANAN DIA ITU 42 DENGAN #Shorts",
+        "source": "Antrean Jadwal (2026-12-12 17:30 WIB)",
+        "reason": "Running ekonomi tahan-pananan dia itu 42 dengan form yang cantik. Nah, latihannya gimana? Dia lagi karena kan max-nya udah enggak bisa, dia lagi gitu kan. Jadi...",
+        "target_product": "Buku The Psychology of Money - Morgan Housel (Komisi 10%)",
+        "product_url": "https://s.shopee.co.id/8fU93pxHyo",
+        "hook": "Running ekonomi tahan-pananan dia itu 42 dengan form yang cantik. Nah, latihannya gimana? Dia lagi k",
+        "status": "Terjadwal Upload"
+      },
+      {
+        "id": "sched_5",
+        "title": "KENAPA SIH SEBENARNYA PERLU DIBAHAS DAN PENTING? #Shorts",
+        "source": "Antrean Jadwal (2026-12-12 19:30 WIB)",
+        "reason": "Kenapa sih sebenarnya perlu dibahas dan penting? Karena running economy itu hmm kita mau lihat sebenarnya kalian efisien atau enggak sih berlarinya. Bukan masal...",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "hook": "Kenapa sih sebenarnya perlu dibahas dan penting? Karena running economy itu hmm kita mau lihat seben",
+        "status": "Terjadwal Upload"
+      }
+    ],
+    "faceless_video_concepts": [
+      {
+        "id": "face_1",
+        "topic": "MILIFE Stand Laptop Aluminium Portable",
+        "hook": "Simak rahasia MILIFE Stand Laptop Aluminium Portable!",
+        "duration": "45 detik",
+        "template": "Studio Maliki 3.0 — Motion Vertical 9:16",
+        "visual_style": "Cyberpunk Motion Typography + AI Voiceover",
+        "call_to_action": "Cek link rekomendasi di bio / https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "target_product": "PHOENIX PHONE — Aksesoris HP & Fast Charging",
+        "product_url": "https://s.shopee.co.id/5VX7Iuib9a"
+      },
+      {
+        "id": "face_2",
+        "topic": "Buku Atomic Habits karya James Clear",
+        "hook": "Simak rahasia Buku Atomic Habits karya James Clear!",
+        "duration": "45 detik",
+        "template": "Studio Maliki 3.0 — Motion Vertical 9:16",
+        "visual_style": "Cyberpunk Motion Typography + AI Voiceover",
+        "call_to_action": "Cek link rekomendasi di bio / https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "target_product": "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
+        "product_url": "https://s.shopee.co.id/2La5X6g1Fo"
+      },
+      {
+        "id": "face_3",
+        "topic": "Mic Wireless Clip On Dual Lavalier Q8",
+        "hook": "Simak rahasia Mic Wireless Clip On Dual Lavalier Q8!",
+        "duration": "45 detik",
+        "template": "Studio Maliki 3.0 — Motion Vertical 9:16",
+        "visual_style": "Cyberpunk Motion Typography + AI Voiceover",
+        "call_to_action": "Cek link rekomendasi di bio / https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "target_product": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+        "product_url": "https://s.shopee.co.id/AAIwqYWjPY"
+      },
+      {
+        "id": "face_4",
+        "topic": "CIVAGO Tumbler Stainless Vakum Panas Dingin",
+        "hook": "Simak rahasia CIVAGO Tumbler Stainless Vakum Panas Dingin!",
+        "duration": "45 detik",
+        "template": "Studio Maliki 3.0 — Motion Vertical 9:16",
+        "visual_style": "Cyberpunk Motion Typography + AI Voiceover",
+        "call_to_action": "Cek link rekomendasi di bio / https://adiprast13-ship-it.github.io/anada-store-katalog/",
+        "target_product": "Wardah Official Shop / Katalog Anada Store",
+        "product_url": "https://adiprast13-ship-it.github.io/anada-store-katalog/"
+      }
+    ]
+  },
+  "models": {
+    "active_provider": "HERMES",
+    "primary_model": "hermes (gemini-4-neon-high)",
+    "account": "anadaedu.store@gmail.com",
+    "tier": "Gemini Plus / Advanced",
+    "subscription_status": "ACTIVE",
+    "chatgpt_accounts": [
+      {
+        "email": "adiprast13@gmail.com",
+        "plan": "ChatGPT Plus",
+        "status": "ACTIVE / ONLINE",
+        "auth_method": "Hermes OAuth Device Code (Pooled)",
+        "credential_id": "f6fdeb",
+        "priority": 0,
+        "supported_models": [
+          "gpt-6.1-sol",
+          "gpt-6.1-terra",
+          "gpt-6-astra"
+        ],
+        "role": "Secondary Brain & Advanced Code/Logic Specialist"
+      },
+      {
+        "email": "srma24kediri@gmail.com",
+        "plan": "ChatGPT Web / Srma24",
+        "status": "ACTIVE / CONNECTED",
+        "auth_method": "Google Chrome Profile 1 Session",
+        "profile_directory": "Profile 1",
+        "priority": 1,
+        "supported_models": [
+          "gpt-4o",
+          "o3-mini"
+        ],
+        "role": "Alternate Content Assistant & Research Specialist"
+      }
+    ],
+    "status": "ONLINE",
+    "mode": "api_server",
+    "fallback_pool": [
+      "antigravity-subscription-directsdk:gemini-4-neon-high",
+      "openai-codex:gpt-6.1-sol",
+      "antigravity-subscription-directsdk:gemini-3.8-flash-high",
+      "antigravity-subscription-directsdk:claude-sonnet-5-5-medium",
+      "opencode-free:deepseek-v4.1-flash-free"
+    ],
+    "agent_specialists": [
+      {
+        "agent": "UKI",
+        "role": "Koordinator & Pengambil Keputusan",
+        "model": "Hermes Brain (gemini-4-neon-high)",
+        "status": "AKTIF"
+      },
+      {
+        "agent": "KARASU",
+        "role": "Distribusi Sosmed & YouTube Data API",
+        "model": "Claude Sonnet 5.5 / Hermes API",
+        "status": "AKTIF"
+      },
+      {
+        "agent": "HIKARI",
+        "role": "Riset Ide Konten & Kurasi Viral",
+        "model": "Gemini 3.8 Flash High Speed",
+        "status": "AKTIF"
+      },
+      {
+        "agent": "SUARA",
+        "role": "Voice Synthesis & Audio Engineer",
+        "model": "Piper TTS Indonesian Natural AI",
+        "status": "LOKAL"
+      },
+      {
+        "agent": "TAKA",
+        "role": "Desain Thumbnail & Visual Prompt",
+        "model": "Pillow / OpenCV Smart Reframe",
+        "status": "LOKAL"
+      },
+      {
+        "agent": "SORA",
+        "role": "Penjadwalan Otomatis Jam WIB",
+        "model": "Watchdog Scheduler (12:00, 17:30, 19:30)",
+        "status": "AKTIF"
+      },
+      {
+        "agent": "HATO",
+        "role": "Liaison Bot & Notifikasi Telegram",
+        "model": "Telegram Bot API Daemon (Terhubung)",
+        "status": "AKTIF"
+      }
+    ]
+  },
+  "catalog": {
+    "total_active": 7,
+    "total_archived": 2,
+    "last_refreshed_wib": "2026-12-11 14:15 WIB",
+    "seasonal_campaigns": [
+      {
+        "name": "Misi Affiliate: Hujan Voucher Desember & 12.12 Sale",
+        "tag": "hujan_voucher_desember",
+        "end_date": "2026-12-15"
+      },
+      {
+        "name": "Shopee 12.12 Mega Campaign",
+        "tag": "twin_12_12",
+        "end_date": "2026-12-13"
+      }
+    ],
+    "active_campaigns": [
+      "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
+      "PHOENIX PHONE — Aksesoris HP & Fast Charging"
+    ],
+    "expiring_soon": [],
+    "trend_signals": [
+      "live sydney",
+      "windy",
+      "bmkg juanda",
+      "cctv",
+      "idx",
+      "bkn",
+      "mohamed salah",
+      "rossi"
+    ],
+    "detected_gaps": [
+      "Kebutuhan Video AI/Coding: Keyboard/Mouse Wireless atau USB Hub Desk",
+      "Kebutuhan Video Kreator/Faceless: Tripod HP & Lampu LED Studio",
+      "Campaign Musiman Aktif: Misi Affiliate: Hujan Voucher Desember & 12.12 Sale (belum ada link promo di katalog)"
+    ],
+    "top_products": [
+      {
+        "name": "MIHYAZ BOOK STORE — Koleksi Buku Sejarah & Pemikiran",
+        "category": "Campaign & Promo",
+        "commission": "s.d. 80% (Komisi XTRA)",
+        "url": "https://s.shopee.co.id/2La5X6g1Fo",
+        "is_campaign": true,
+        "campaign_end": null,
+        "trend_score": 88.0,
+        "demand_matches": 2
+      },
+      {
+        "name": "PHOENIX PHONE — Aksesoris HP & Fast Charging",
+        "category": "Campaign & Promo",
+        "commission": "s.d. 80% (Komisi XTRA)",
+        "url": "https://s.shopee.co.id/5VX7Iuib9a",
+        "is_campaign": true,
+        "campaign_end": null,
+        "trend_score": 84.0,
+        "demand_matches": 1
+      },
+      {
+        "name": "CIVAGO Tumbler Stainless Vakum Panas/Dingin (Komisi XTRA 18%)",
+        "category": "Kopi & Olahraga",
+        "commission": "18.15% (Komisi XTRA)",
+        "url": "https://s.shopee.co.id/70Lv4oFXm2",
+        "is_campaign": false,
+        "campaign_end": null,
+        "trend_score": 44.08,
+        "demand_matches": 14
+      },
+      {
+        "name": "MILIFE Stand Laptop Aluminium Portable (Komisi 15%)",
+        "category": "AI & Laptop",
+        "commission": "15%",
+        "url": "https://s.shopee.co.id/Lp18HPn98",
+        "is_campaign": false,
+        "campaign_end": null,
+        "trend_score": 42.5,
+        "demand_matches": 22
+      },
+      {
+        "name": "Mic Wireless Clip On Dual Lavalier Q8 (Komisi 13%)",
+        "category": "Podcast & Konten",
+        "commission": "13%",
+        "url": "https://s.shopee.co.id/AAIwqYWjPY",
+        "is_campaign": false,
+        "campaign_end": null,
+        "trend_score": 41.5,
+        "demand_matches": 17
+      },
+      {
+        "name": "Buku Atomic Habits - James Clear (Komisi XTRA)",
+        "category": "Otak & Fokus",
+        "commission": "7% (Komisi XTRA)",
+        "url": "https://s.shopee.co.id/50aqgnsKIs",
+        "is_campaign": false,
+        "campaign_end": null,
+        "trend_score": 38.5,
+        "demand_matches": 24
+      }
+    ]
+  },
+  "links": {
+    "public_dashboard": "https://adiprast13-ship-it.github.io/anada-store-katalog/dashboard.html",
+    "microsite_katalog": "https://adiprast13-ship-it.github.io/anada-store-katalog/",
+    "youtube_channel": "https://www.youtube.com/@AnadaStore",
+    "instagram_profile": "https://www.instagram.com/ukishoten/",
+    "tiktok_profile": "https://www.tiktok.com/@ukishoten",
+    "shopee_wardah_campaign": "https://s.shopee.co.id/4VeaCnAfLI"
+  }
+}
